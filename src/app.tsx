@@ -2,6 +2,7 @@ import { signal } from '@preact/signals'
 import { library } from './data/library.ts'
 import { lang, persistLang, t } from './i18n/lang.ts'
 import { createPlacesModel } from './places/model.ts'
+import { InstallButton, PwaNotices } from './pwa/PwaBar.tsx'
 import { PlacePicker } from './places/PlacePicker.tsx'
 import { createPlaceStore } from './places/store.ts'
 import { ResultScreen } from './result/ResultScreen.tsx'
@@ -42,9 +43,11 @@ export function App() {
           {view.value === 'result' ? <a href="#/wax-box">{T.nav.waxBox}</a> : <a href="#/">{T.nav.back}</a>}{' '}
           <button type="button" class="lang" lang={lang.value === 'en' ? 'de' : 'en'} onClick={() => (lang.value = lang.value === 'en' ? 'de' : 'en')}>
             {T.switchTo}
-          </button>
+          </button>{' '}
+          <InstallButton />
         </nav>
       </header>
+      <PwaNotices />
       <main>
         {view.value === 'waxBox' ? (
           <WaxBoxScreen model={waxBox} library={library} />

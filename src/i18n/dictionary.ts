@@ -69,6 +69,14 @@ const en = {
     disclaimer: 'Estimates from weather models and public product data. No guarantee. Test on snow.',
   },
 
+  pwa: {
+    offline: 'You’re offline. The app uses the weather saved on this device.',
+    install: 'Install app',
+    updateReady: 'A new version of xcwax is ready.',
+    reload: 'Reload',
+    later: 'Later',
+  },
+
   waxBox: {
     title: 'Your wax box',
     intro: 'Tick the wax lines you own. Recommendations then show only these waxes.',
@@ -154,6 +162,14 @@ const de: Dictionary = {
     why: 'Warum dieses Wachs?',
     attribution: ['Wetterdaten von ', 'Open-Meteo.com', ' (', 'CC BY 4.0', '), auf die Loipenhöhe umgerechnet.'],
     disclaimer: 'Schätzungen aus Wettermodellen und öffentlichen Produktdaten. Keine Gewähr. Auf Schnee testen.',
+  },
+
+  pwa: {
+    offline: 'Du bist offline. Die App nutzt das auf diesem Gerät gespeicherte Wetter.',
+    install: 'App installieren',
+    updateReady: 'Eine neue Version von xcwax ist bereit.',
+    reload: 'Neu laden',
+    later: 'Später',
   },
 
   waxBox: {
