@@ -69,6 +69,14 @@ Steps, first match wins. "Since cover" means after the most recent **Significant
 
 Forecast hours up to ski time count like history. When the class depends on forecast snowfall, the UI says so and offers a one-tap switch to the class without it.
 
+How the steps read the series (T07, `src/engine/classifier.ts`):
+
+- The window is the 21 days before the ski-time hour, ski-time hour included; hours after ski time never count.
+- The most recent significant snowfall ends at the last snowing hour whose trailing 24 h total reaches 5 cm; "since cover" means the hours after it.
+- With several thaws since cover, the most recent one decides; the refreeze must come after it.
+- Forecast hours are those starting after "now". The class "depends on forecast snowfall" when classifying again with their snowfall set to 0 gives a different class.
+- Flags read the ski-time hour; a missing value (e.g. no snow depth) raises no flag.
+
 **Warning flags** (never change the wax):
 
 - **Falling snow**: snowfall > 0 in the ski-time hour or the hour before.
