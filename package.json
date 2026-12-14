@@ -11,7 +11,8 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "check": "npm run typecheck && npm test && npm run build"
+    "check": "npm run typecheck && npm test && npm run build",
+    "weather:record": "node scripts/record-weather-fixture.ts"
   },
   "engines": {
     "node": ">=22.12.0"
@@ -24,6 +25,7 @@
     "@babel/core": "^7.29.19",
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^26.6.12",
+    "fake-indexeddb": "^6.2.9",
     "typescript": "^7.0.2",
     "vite": "^8.4.3",
     "vitest": "^5.1.2",

@@ -20,5 +20,5 @@
     "noEmit": true,
     "types": ["vite/client", "node"]
   },
-  "include": ["src", "vite.config.ts", "base-path.ts", "base-path.test.ts"]
+  "include": ["src", "scripts", "vite.config.ts", "base-path.ts", "base-path.test.ts"]
 }
