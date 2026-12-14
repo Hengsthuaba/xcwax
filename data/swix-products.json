@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-14",
+  "waxLines": [
+    { "id": "V", "name": "V hard wax", "mode": "grip", "form": "solid", "core": true },
+    { "id": "VP", "name": "VP Pro hard wax", "mode": "grip", "form": "solid", "core": true },
+    { "id": "VG", "name": "VG binder", "mode": "grip", "form": "solid", "core": true },
+    { "id": "VGS", "name": "VGS binder spray", "mode": "grip", "form": "spray", "core": true },
+    { "id": "KX", "name": "KX klister", "mode": "grip", "form": "tube", "core": true },
+    { "id": "KB", "name": "KB base klister spray", "mode": "grip", "form": "spray", "core": true },
+    { "id": "K", "name": "K klister", "mode": "grip", "form": "tube", "core": false },
+    { "id": "K-spray", "name": "K quick klister spray", "mode": "grip", "form": "spray", "core": false },
+    { "id": "KN", "name": "KN Nero klister", "mode": "grip", "form": "tube", "core": false },
+    { "id": "PS-solid", "name": "PS solid", "mode": "glide", "form": "solid", "core": true },
+    { "id": "PS-liquid", "name": "PS liquid", "mode": "glide", "form": "liquid", "core": true },
+    { "id": "HS-solid", "name": "HS solid", "mode": "glide", "form": "solid", "core": true },
+    { "id": "HS-liquid", "name": "HS liquid", "mode": "glide", "form": "liquid", "core": true }
+  ],
+  "products": []
+}

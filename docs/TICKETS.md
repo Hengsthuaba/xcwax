@@ -9,9 +9,9 @@ One ticket = one PR. Order is the build order; each ticket names what it depends
 
 ## Wax data
 
-- [ ] **T03 Grip core data** (L, after T02): V, VP, VG/VGS, KX, KX20/KB20C from swixsport.com with quotes, `source.url`, `checkedAt`. Settle V05 and V30 conflicts in `note`. Klister `snowClasses` tags with quotes. No `unverified`.
-- [ ] **T04 Grip other data** (M, after T02): K21S, K22, K65C, K70C, KN33, KN44, KB20-150C, KC60. `unverified` allowed where not traceable.
-- [ ] **T05 Glide data** (M, after T02): PS solid (Polar, 5–10), PS liquid, HS solid, HS liquid.
+- [ ] **T03 Grip core data** (L, after T02): V, VP, VG/VGS, KX (incl. KX20), KB20C/KB20-150C from swixsport.com with quotes, `source.url`, `checkedAt`. Settle V05 and V30 conflicts in `note`. Klister `snowClasses` tags with quotes. No `unverified`.
+- [ ] **T04 Grip other data** (M, after T02): K21S, K22, K65C, K70C, KN33, KN44, KC60. Add the KC wax line once KC60's form (tube?) is checked on its page. `unverified` allowed where not traceable.
+- [ ] **T05 Glide data** (M, after T02): PS solid (Polar, 5–10), PS liquid, HS solid, HS liquid. One entry per wax, not per pack size. Liquid and solid ranges can differ (e.g. HS6 liquid −4…−12 vs HS6 solid −6…−12): take each from its own page.
 
 ## Engine
 
