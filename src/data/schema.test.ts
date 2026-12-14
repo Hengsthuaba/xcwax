@@ -74,6 +74,15 @@ describe('wax data schema', () => {
     expect(() => validateWaxLibrary(lib([v50]))).not.toThrow()
   })
 
+  it('accepts a product without a colour word and with Norwegian quotes', () => {
+    const { waxColour: _, ...noColour } = glide
+    expect(() => validateWaxLibrary(lib([{ ...noColour, quoteLang: 'no' }]))).not.toThrow()
+  })
+
+  it('rejects a quote language other than Norwegian', () => {
+    expectInvalid([{ ...glide, quoteLang: 'de' }], /quoteLang/)
+  })
+
   it('accepts a klister whose text names no snow type', () => {
     expect(() => validateWaxLibrary(lib([{ ...klister, klisterSnow: { basis: 'temperatureOnly' } }]))).not.toThrow()
   })
