@@ -15,3 +15,52 @@ footer {
   font-size: 0.85rem;
   opacity: 0.8;
 }
+
+.muted {
+  opacity: 0.7;
+}
+
+.small {
+  font-size: 0.85rem;
+}
+
+.places label {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+.places input[type='search'] {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 0.25rem;
+  padding: 0.5rem;
+  font: inherit;
+}
+
+.places input[type='number'] {
+  width: 6rem;
+  font: inherit;
+}
+
+.places ul {
+  list-style: none;
+  padding: 0;
+}
+
+.places li {
+  margin: 0.25rem 0;
+}
+
+.places button {
+  font: inherit;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+.places button.link {
+  background: none;
+  border: none;
+  text-decoration: underline;
+  padding: 0.4rem;
+}
