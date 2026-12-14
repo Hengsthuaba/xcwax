@@ -7,6 +7,6 @@ export default defineConfig({
   base: resolveBasePath(process.env.BASE_PATH),
   plugins: [validateWaxData(), preact()],
   test: {
-    include: ['src/**/*.test.ts', '*.test.ts'],
+    include: ['src/**/*.test.{ts,tsx}', '*.test.ts'],
   },
 })
