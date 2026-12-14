@@ -26,4 +26,4 @@ npm run check    # typecheck, tests, production build
 
 ## License
 
-Code: [MIT](LICENSE). The wax data comes with its own notice (added with the data).
+Code: [MIT](LICENSE). The wax data in `data/` has its own notice: [DATA-NOTICE.md](DATA-NOTICE.md).
