@@ -8,7 +8,7 @@ Every product entry was collected by hand from its public product page on swixsp
 
 - `source.url`: the product page it was taken from
 - `source.checkedAt`: the date the page was last checked
-- `quote`: the sentence from the product description each temperature range or snow-type tag is based on
+- `quote`: the sentence from the product description each temperature range or snow-type tag is based on; when the description gives no range, `quoteFrom` says the quote is the product name (`name`) or the page's spec table (`specs`)
 - `note`: where the product name, description and structured page data disagree, and how that was settled
 
 The description text is treated as the source of truth (see `docs/adr/0002-description-text-wins-over-structured-data.md`). An entry marked `unverified: true` contains a value that couldn't be traced to its product page; the app says so wherever it's shown.

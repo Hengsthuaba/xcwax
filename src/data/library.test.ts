@@ -11,6 +11,14 @@ const GRIP_CORE = {
   KB: ['KB20C', 'KB20-150C'],
 }
 
+/** Glide products (spec §2): one entry per wax, not per pack size; must all be fully sourced. */
+const GLIDE = {
+  'PS-solid': ['PS-Polar', 'PS5', 'PS6', 'PS7', 'PS8', 'PS10'],
+  'PS-liquid': ['PS6L', 'PS7L', 'PS8L', 'PS10L'],
+  'HS-solid': ['HS5', 'HS6', 'HS7', 'HS8', 'HS10'],
+  'HS-liquid': ['HS6L', 'HS7L', 'HS8L', 'HS10L'],
+}
+
 const byId = new Map(library.products.map((p) => [p.id, p]))
 
 describe('grip core data', () => {
@@ -40,5 +48,29 @@ describe('grip core data', () => {
         (p) => p.klisterSnow?.basis === 'description' && p.klisterSnow.tags.some((t) => t.snowClass === 'icy'),
       ),
     ).toBe(true)
+  })
+})
+
+describe('glide data', () => {
+  it.each(Object.entries(GLIDE))('wax line %s has exactly the expected products', (line, codes) => {
+    const inLine = library.products.filter((p) => p.waxLine === line).map((p) => p.id)
+    expect(inLine.sort()).toEqual([...codes].sort())
+  })
+
+  it.each(Object.values(GLIDE).flat())('%s is a sourced, verified glide wax with one range', (id) => {
+    const p = byId.get(id)
+    expect(p?.kind).toBe('glide')
+    expect(p?.unverified).toBeUndefined()
+    expect(p?.source.url).toMatch(/^https:\/\/swixsport\.com\//)
+    expect(p?.ranges.basis).toBe('single')
+  })
+
+  it('takes liquid and solid ranges from their own pages (HS6 liquid -12…-4, HS6 solid -12…-6)', () => {
+    const range = (id: string) => {
+      const r = byId.get(id)?.ranges
+      return r?.basis === 'single' ? [r.all.min, r.all.max] : undefined
+    }
+    expect(range('HS6L')).toEqual([-12, -4])
+    expect(range('HS6')).toEqual([-12, -6])
   })
 })
