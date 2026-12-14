@@ -106,6 +106,7 @@ describe('conditions', () => {
         text: 'Near 0°C, dry air and fresh snow are required.',
         url: library.products.find((p) => p.id === 'V40')!.source.url,
         label: 'Swix product page, original English',
+        lang: 'en',
       },
     ])
 

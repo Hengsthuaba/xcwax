@@ -10,6 +10,8 @@ export interface RenderedQuote {
   url: string
   /** e.g. "Swix product page, original English". */
   label: string
+  /** The quote's own language, for the `lang` attribute: Swix text is never translated. */
+  lang: 'en' | 'no'
 }
 
 export interface RenderedLine {
@@ -80,7 +82,7 @@ const products = (lang: Lang, ps: NamedProduct[]) => list(lang, ps.map((p) => pr
 function renderQuote(lang: Lang, q: Quote | null): RenderedQuote[] {
   if (!q) return []
   const s = STRINGS[lang]
-  return [{ text: q.text, url: q.url, label: `${s.quoteFrom[q.from]}, ${s.original[q.lang]}` }]
+  return [{ text: q.text, url: q.url, label: `${s.quoteFrom[q.from]}, ${s.original[q.lang]}`, lang: q.lang }]
 }
 
 const line = (text: string, heuristic = false, quotes: RenderedQuote[] = []): RenderedLine => ({ text, quotes, heuristic })

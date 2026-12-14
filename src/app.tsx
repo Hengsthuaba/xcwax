@@ -1,5 +1,6 @@
 import { signal } from '@preact/signals'
 import { library } from './data/library.ts'
+import { lang, persistLang, t } from './i18n/lang.ts'
 import { createPlacesModel } from './places/model.ts'
 import { PlacePicker } from './places/PlacePicker.tsx'
 import { createPlaceStore } from './places/store.ts'
@@ -9,9 +10,11 @@ import { createWaxBoxModel } from './waxbox/model.ts'
 import { WaxBoxScreen } from './waxbox/WaxBoxScreen.tsx'
 import { openWeatherStore } from './weather/cache.ts'
 
+persistLang(localStorage)
+
 const places = createPlacesModel({
   store: createPlaceStore(localStorage),
-  language: () => 'en',
+  language: () => lang.value,
   geolocation: 'geolocation' in navigator ? navigator.geolocation : undefined,
 })
 const waxBox = createWaxBoxModel(localStorage, library)
@@ -28,13 +31,19 @@ addEventListener('hashchange', () => {
 
 export function App() {
   const place = places.current.value
+  const T = t.value
   return (
     <>
       <header class="top">
         <h1 class="brand">
           <a href="#/">xcwax</a>
         </h1>
-        <nav>{view.value === 'result' ? <a href="#/wax-box">Wax box</a> : <a href="#/">Back to recommendation</a>}</nav>
+        <nav>
+          {view.value === 'result' ? <a href="#/wax-box">{T.nav.waxBox}</a> : <a href="#/">{T.nav.back}</a>}{' '}
+          <button type="button" class="lang" lang={lang.value === 'en' ? 'de' : 'en'} onClick={() => (lang.value = lang.value === 'en' ? 'de' : 'en')}>
+            {T.switchTo}
+          </button>
+        </nav>
       </header>
       <main>
         {view.value === 'waxBox' ? (
@@ -47,7 +56,7 @@ export function App() {
         )}
       </main>
       <footer>
-        <p>Not affiliated with or endorsed by Swix or Brav. Swix and all product names are trademarks of their owner.</p>
+        <p>{T.footer}</p>
       </footer>
     </>
   )

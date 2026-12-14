@@ -1,33 +1,20 @@
 import type { Product, Range, WaxLibrary } from '../data/schema.ts'
+import { lang, locale, t } from '../i18n/lang.ts'
 import { groupedLines, type WaxBoxModel } from './model.ts'
 
-/** UI text; T13 moves it into the EN/DE dictionary. */
-const TEXT = {
-  title: 'Your wax box',
-  intro: 'Tick the wax lines you own. Recommendations then show only these waxes.',
-  edit: 'Edit single waxes',
-  doneEditing: 'Done',
-  mode: { grip: 'Grip wax', glide: 'Glide wax' },
-  count: (owned: number, total: number) => `${owned} of ${total}`,
-  empty: 'Your box is empty, so recommendations use every Swix wax the app knows.',
-  total: (n: number) => `${n} waxes in your box.`,
-  clear: 'Empty the box',
-  unverified: 'unverified',
-  newSnow: 'new',
-  transformed: 'transformed',
-  noRange: 'no range',
-}
 
-const deg = (x: number) => new Intl.NumberFormat('en-GB', { maximumFractionDigits: 1, signDisplay: 'exceptZero' }).format(x)
-const span = (r: Range) => (r.min === r.max ? `${deg(r.min)} °C` : `${deg(r.min)} to ${deg(r.max)} °C`)
+const deg = (x: number) => new Intl.NumberFormat(locale(lang.value), { maximumFractionDigits: 1, signDisplay: 'exceptZero' }).format(x)
+const span = (r: Range) => (r.min === r.max ? `${deg(r.min)} °C` : `${deg(r.min)} ${t.value.waxBox.to} ${deg(r.max)} °C`)
 
 function rangeText(p: Product): string {
+  const TEXT = t.value.waxBox
   if (p.ranges.basis === 'bySnow') return `${TEXT.newSnow} ${span(p.ranges.new)} · ${TEXT.transformed} ${span(p.ranges.transformed)}`
   if (p.ranges.basis === 'single') return span(p.ranges.all)
   return TEXT.noRange
 }
 
 export function WaxBoxScreen({ model, library }: { model: WaxBoxModel; library: WaxLibrary }) {
+  const TEXT = t.value.waxBox
   const editing = model.editing.value
   const total = model.ids.value.length
   return (
@@ -67,7 +54,7 @@ export function WaxBoxScreen({ model, library }: { model: WaxBoxModel; library: 
                       }}
                       onChange={() => model.toggleLine(line.id)}
                     />{' '}
-                    <strong>{line.name}</strong> <span class="muted small">{TEXT.count(owned, products.length)}</span>
+                    <strong>{TEXT.lineName[line.id] ?? line.name}</strong> <span class="muted small">{TEXT.count(owned, products.length)}</span>
                   </label>
                   {editing && (
                     <ul class="products">
