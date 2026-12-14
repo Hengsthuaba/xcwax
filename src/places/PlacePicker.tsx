@@ -1,33 +1,11 @@
 import { useSignal, useSignalEffect } from '@preact/signals'
+import { t } from '../i18n/lang.ts'
 import type { PlacesModel } from './model.ts'
 import { MAX_ELEVATION_M, MIN_ELEVATION_M } from './store.ts'
 
-/** UI text; T13 moves it into the EN/DE dictionary. */
-const TEXT = {
-  searchLabel: 'Search for a place',
-  searchPlaceholder: 'e.g. Seefeld, Holmenkollen',
-  searching: 'Searching…',
-  noHits: 'No place found.',
-  searchFailed: 'Search needs a connection. Try again when online.',
-  useMyLocation: 'Use my location',
-  locating: 'Locating…',
-  locateError: {
-    unsupported: 'This browser can’t share its location.',
-    denied: 'Location access was denied. Search for a place instead.',
-    unavailable: 'Your location couldn’t be found. Search for a place instead.',
-  },
-  currentLocation: 'Current location (not saved)',
-  trailElevation: 'Trail elevation',
-  gridElevation: (m: number) => `Weather model assumes ${m} m here`,
-  gridUnknown: 'Weather model elevation unknown',
-  saveAs: 'Save this place as',
-  save: 'Save',
-  saved: 'Saved places',
-  remove: (name: string) => `Remove ${name}`,
-  change: 'Change place',
-}
 
 export function PlacePicker({ model }: { model: PlacesModel }) {
+  const TEXT = t.value.place
   const query = useSignal('')
   const picking = useSignal(model.current.value === null)
   const saveName = useSignal('')
@@ -47,7 +25,7 @@ export function PlacePicker({ model }: { model: PlacesModel }) {
   const showPicker = picking.value || place === null
 
   return (
-    <section class="places" aria-label="Place">
+    <section class="places" aria-label={TEXT.sectionLabel}>
       {place && !showPicker && (
         <div class="place-current">
           <p class="place-name">
