@@ -19,7 +19,7 @@
     "lighthouse": "node scripts/lighthouse.ts"
   },
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=22.18.0"
   },
   "dependencies": {
     "@preact/signals": "^2.12.0",
