@@ -25,10 +25,15 @@ export const t = computed(() => DICTIONARY[lang.value])
 /** Locale for numbers and times. */
 export const locale = (l: Lang) => (l === 'de' ? 'de-DE' : 'en-GB')
 
-/** Saves the language and keeps <html lang> in step (screen readers, hyphenation). */
+/**
+ * Keeps <html lang> in step (screen readers, hyphenation) and saves the language once the user
+ * switches it; a language only detected from the browser isn't written to the device.
+ */
 export function persistLang(storage: Storage) {
+  let first = true
   return effect(() => {
-    storage.setItem(LANG_KEY, lang.value)
     document.documentElement.lang = lang.value
+    if (!first) storage.setItem(LANG_KEY, lang.value)
+    first = false
   })
 }

@@ -326,3 +326,24 @@ footer {
   color: inherit;
   text-decoration: underline;
 }
+
+.legal h3 {
+  margin-top: 1.5rem;
+}
+
+.legal li {
+  margin: 0.25rem 0;
+}
+
+.legal button {
+  font: inherit;
+  padding: 0.4rem 0.75rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.legal button.link {
+  background: none;
+  border: none;
+  text-decoration: underline;
+}
