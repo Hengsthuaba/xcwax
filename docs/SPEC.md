@@ -59,11 +59,10 @@ All thresholds live in one named table and are labelled "app heuristic, not from
 | new-snow age | ≤ 72 h before ski time |
 | thaw | air ≥ +0.5 °C for ≥ 3 consecutive h, or rain ≥ 1 mm in an hour |
 | refreeze | after a thaw, air ≤ −2 °C for ≥ 6 consecutive h |
-| recent thaw | a thaw ending ≤ 12 h before ski time with no refreeze since |
 
 Steps, first match wins. "Since cover" means after the most recent **Significant snowfall** within the 21 days, or the whole 21 days when there was none.
 
-1. Air ≥ 0 °C at ski time, or a recent thaw → **Wet snow**.
+1. Air ≥ 0 °C at ski time, or a thaw since cover with no refreeze after it → **Wet snow**. (Decided after the grilling: a thaw that never refroze counts as wet however long ago it was; this replaces the earlier 12 h limit.)
 2. A thaw since cover, followed by a refreeze → **Icy snow**.
 3. Significant snowfall within the new-snow age → **New snow**.
 4. Otherwise → **Transformed snow**.
@@ -141,6 +140,3 @@ Vite + TypeScript (strict), Preact + Signals, zod, vite-plugin-pwa, own i18n dic
 
 Tests green; grip core data fully sourced; README explains how a recommendation is made and how to update wax data; deployed URL works on a phone; Lighthouse ≥ 90 on mobile.
 
-## 10. Open point for review
-
-**A thaw more than 12 h ago, with no refreeze since** (e.g. +2 °C yesterday, −1 °C since) matches none of the agreed rules for Wet or Icy, so the class falls through to New or Transformed. Proposal: treat any thaw since cover with no refreeze as **Wet snow**, i.e. drop the 12 h limit. Needs your yes before the classifier ticket.

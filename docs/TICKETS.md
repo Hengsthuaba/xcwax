@@ -16,7 +16,7 @@ One ticket = one PR. Order is the build order; each ticket names what it depends
 ## Engine
 
 - [ ] **T06 Weather client + fixtures** (M, after T01): Open-Meteo request builder (spec §3), response parsing to an hourly series, script to record fixtures, IndexedDB cache with the 60 min rule, offline lapse-rate shift.
-- [ ] **T07 Classifier** (M, after T06, needs spec §10 answered): pure classifier, thresholds table, the three warning flags, forecast-dependence marker, scenario tests.
+- [ ] **T07 Classifier** (M, after T06): pure classifier, thresholds table, the three warning flags, forecast-dependence marker, scenario tests.
 - [ ] **T08 Matcher** (L, after T03, T05, T07): grip and glide matching, inclusive edges, ±0.5 °C point ranges, slip/ice lines, binder rule, klister tags, wax box filter, empty box and no-fit cases, overrides, boundary test table.
 - [ ] **T09 Explanations** (M, after T08): structured "Why this wax?" reasons (rule fired, thresholds, Swix quotes with URL), rendered text EN/DE.
 
