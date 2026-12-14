@@ -2,19 +2,843 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-14",
   "waxLines": [
-    { "id": "V", "name": "V hard wax", "mode": "grip", "form": "solid", "core": true },
-    { "id": "VP", "name": "VP Pro hard wax", "mode": "grip", "form": "solid", "core": true },
-    { "id": "VG", "name": "VG binder", "mode": "grip", "form": "solid", "core": true },
-    { "id": "VGS", "name": "VGS binder spray", "mode": "grip", "form": "spray", "core": true },
-    { "id": "KX", "name": "KX klister", "mode": "grip", "form": "tube", "core": true },
-    { "id": "KB", "name": "KB base klister spray", "mode": "grip", "form": "spray", "core": true },
-    { "id": "K", "name": "K klister", "mode": "grip", "form": "tube", "core": false },
-    { "id": "K-spray", "name": "K quick klister spray", "mode": "grip", "form": "spray", "core": false },
-    { "id": "KN", "name": "KN Nero klister", "mode": "grip", "form": "tube", "core": false },
-    { "id": "PS-solid", "name": "PS solid", "mode": "glide", "form": "solid", "core": true },
-    { "id": "PS-liquid", "name": "PS liquid", "mode": "glide", "form": "liquid", "core": true },
-    { "id": "HS-solid", "name": "HS solid", "mode": "glide", "form": "solid", "core": true },
-    { "id": "HS-liquid", "name": "HS liquid", "mode": "glide", "form": "liquid", "core": true }
+    {
+      "id": "V",
+      "name": "V hard wax",
+      "mode": "grip",
+      "form": "solid",
+      "core": true
+    },
+    {
+      "id": "VP",
+      "name": "VP Pro hard wax",
+      "mode": "grip",
+      "form": "solid",
+      "core": true
+    },
+    {
+      "id": "VG",
+      "name": "VG binder",
+      "mode": "grip",
+      "form": "solid",
+      "core": true
+    },
+    {
+      "id": "VGS",
+      "name": "VGS binder spray",
+      "mode": "grip",
+      "form": "spray",
+      "core": true
+    },
+    {
+      "id": "KX",
+      "name": "KX klister",
+      "mode": "grip",
+      "form": "tube",
+      "core": true
+    },
+    {
+      "id": "KB",
+      "name": "KB base klister spray",
+      "mode": "grip",
+      "form": "spray",
+      "core": true
+    },
+    {
+      "id": "K",
+      "name": "K klister",
+      "mode": "grip",
+      "form": "tube",
+      "core": false
+    },
+    {
+      "id": "K-spray",
+      "name": "K quick klister spray",
+      "mode": "grip",
+      "form": "spray",
+      "core": false
+    },
+    {
+      "id": "KN",
+      "name": "KN Nero klister",
+      "mode": "grip",
+      "form": "tube",
+      "core": false
+    },
+    {
+      "id": "PS-solid",
+      "name": "PS solid",
+      "mode": "glide",
+      "form": "solid",
+      "core": true
+    },
+    {
+      "id": "PS-liquid",
+      "name": "PS liquid",
+      "mode": "glide",
+      "form": "liquid",
+      "core": true
+    },
+    {
+      "id": "HS-solid",
+      "name": "HS solid",
+      "mode": "glide",
+      "form": "solid",
+      "core": true
+    },
+    {
+      "id": "HS-liquid",
+      "name": "HS liquid",
+      "mode": "glide",
+      "form": "liquid",
+      "core": true
+    }
   ],
-  "products": []
+  "products": [
+    {
+      "id": "V05",
+      "code": "V05",
+      "name": "V05 Polar",
+      "waxLine": "V",
+      "kind": "hardWax",
+      "waxColour": "polar",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -25,
+          "max": -12,
+          "quote": "Perfect for new, falling snow from -12°C to -25°C and for old or transformed snow from -15°C to -30°C."
+        },
+        "transformed": {
+          "min": -30,
+          "max": -15,
+          "quote": "Perfect for new, falling snow from -12°C to -25°C and for old or transformed snow from -15°C to -30°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/v05-polar-hardwax-25c-to-12c-43g--V0005-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "Structured page data gives a general range of -25…-10 °C; the description and the name say -12 °C as the warm limit for new snow. Description used."
+    },
+    {
+      "id": "V20",
+      "code": "V20",
+      "name": "V20 Green",
+      "waxLine": "V",
+      "kind": "hardWax",
+      "waxColour": "green",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -15,
+          "max": -8,
+          "quote": "Works perfectly in new, falling snow from -8°C to -15°C and on old or transformed snow from -10°C to -18°C."
+        },
+        "transformed": {
+          "min": -18,
+          "max": -10,
+          "quote": "Works perfectly in new, falling snow from -8°C to -15°C and on old or transformed snow from -10°C to -18°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/v20-green-hardwax-15c-to-8c-43g--V0020-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "V30",
+      "code": "V30",
+      "name": "V30 Blue",
+      "waxLine": "V",
+      "kind": "hardWax",
+      "waxColour": "blue",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -10,
+          "max": -2,
+          "quote": "Provides reliable grip in new, falling snow from -2°C to -10°C and in old or transformed snow from -5°C to -15°C."
+        },
+        "transformed": {
+          "min": -15,
+          "max": -5,
+          "quote": "Provides reliable grip in new, falling snow from -2°C to -10°C and in old or transformed snow from -5°C to -15°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/v30-blue-hardwax-10c-to-2c-43g--V0030-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "Structured page data has the general low limit as \"10\" (minus sign missing); its new-snow fields and the description say -10 °C. Description used."
+    },
+    {
+      "id": "V40",
+      "code": "V40",
+      "name": "V40 Blue Extra",
+      "waxLine": "V",
+      "kind": "hardWax",
+      "waxColour": "blue extra",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -7,
+          "max": -1,
+          "quote": "Works best in new, falling snow from -1°C to -7°C and in old or transformed snow from -3°C to -10°C."
+        },
+        "transformed": {
+          "min": -10,
+          "max": -3,
+          "quote": "Works best in new, falling snow from -1°C to -7°C and in old or transformed snow from -3°C to -10°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/v40-blue-extra-hardwax-7c-to-1c-43g--V0040-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "V45",
+      "code": "V45",
+      "name": "V45 Violet Special",
+      "waxLine": "V",
+      "kind": "hardWax",
+      "waxColour": "violet special",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -3,
+          "max": 0,
+          "quote": "When V40 Blue Extra no longer provides optimal grip, Violet Special delivers reliable performance in new, falling snow from 0°C to -3°C and in old or transformed snow from -2°C to -6°C."
+        },
+        "transformed": {
+          "min": -6,
+          "max": -2,
+          "quote": "When V40 Blue Extra no longer provides optimal grip, Violet Special delivers reliable performance in new, falling snow from 0°C to -3°C and in old or transformed snow from -2°C to -6°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/v45-violet-special-hardwax-3c-to-0c-43g--V0045-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "V50",
+      "code": "V50",
+      "name": "V50 Violet",
+      "waxLine": "V",
+      "kind": "hardWax",
+      "waxColour": "violet",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": 0,
+          "max": 0,
+          "quote": "Suitable for new, falling snow at 0°C and old or transformed snow from -1°C to -3°C."
+        },
+        "transformed": {
+          "min": -3,
+          "max": -1,
+          "quote": "Suitable for new, falling snow at 0°C and old or transformed snow from -1°C to -3°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/v50-violet-hardwax-0c-43g--V0050-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "V55",
+      "code": "V55",
+      "name": "V55 Red Special",
+      "waxLine": "V",
+      "kind": "hardWax",
+      "waxColour": "red special",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": 0,
+          "max": 1,
+          "quote": "Suitable for new, falling snow from +1°C to 0°C and old or transformed snow from 0°C to -2°C."
+        },
+        "transformed": {
+          "min": -2,
+          "max": 0,
+          "quote": "Suitable for new, falling snow from +1°C to 0°C and old or transformed snow from 0°C to -2°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/v55-red-special-hardwax-0c-to-1c-43g--V0055-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "V60",
+      "code": "V60",
+      "name": "V60 Red/Silver",
+      "waxLine": "V",
+      "kind": "hardWax",
+      "waxColour": "red/silver",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": 0,
+          "max": 3,
+          "quote": "Suitable for new, falling snow from +3°C to 0°C and old or transformed snow from +1°C to -1°C."
+        },
+        "transformed": {
+          "min": -1,
+          "max": 1,
+          "quote": "Suitable for new, falling snow from +3°C to 0°C and old or transformed snow from +1°C to -1°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/v60-red-silver-hardwax-0c-to-3c-43g--V0060-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "VP30",
+      "code": "VP30",
+      "name": "VP30 Pro Light Blue",
+      "waxLine": "VP",
+      "kind": "hardWax",
+      "waxColour": "light blue",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -16,
+          "max": -8,
+          "quote": "Ideal for new and fine-grained snow from -8°C to -16°C, and for old/transformed snow from -12°C to -20°C."
+        },
+        "transformed": {
+          "min": -20,
+          "max": -12,
+          "quote": "Ideal for new and fine-grained snow from -8°C to -16°C, and for old/transformed snow from -12°C to -20°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp30-pro-light-blue-16c-to-8c-43g--VP30-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "VP40",
+      "code": "VP40",
+      "name": "VP40 Pro Blue",
+      "waxLine": "VP",
+      "kind": "hardWax",
+      "waxColour": "blue",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -10,
+          "max": -4,
+          "quote": "Suitable for new and fine-grained snow from -4°C to -10°C, and for old/transformed snow from -5°C to -14°C."
+        },
+        "transformed": {
+          "min": -14,
+          "max": -5,
+          "quote": "Suitable for new and fine-grained snow from -4°C to -10°C, and for old/transformed snow from -5°C to -14°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp40-pro-blue-10c-to-4c-43g--VP40-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "VP45",
+      "code": "VP45",
+      "name": "VP45 Pro Blue/Violet",
+      "waxLine": "VP",
+      "kind": "hardWax",
+      "waxColour": "blue/violet",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -5,
+          "max": -1,
+          "quote": "Suitable for new and fine-grained snow from -1°C to -5°C, and for old/transformed snow from -3°C to -8°C."
+        },
+        "transformed": {
+          "min": -8,
+          "max": -3,
+          "quote": "Suitable for new and fine-grained snow from -1°C to -5°C, and for old/transformed snow from -3°C to -8°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp45-pro-blue-violet-5c-to-1c-43g--VP45-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "VP50",
+      "code": "VP50",
+      "name": "VP50 Pro Light Violet",
+      "waxLine": "VP",
+      "kind": "hardWax",
+      "waxColour": "light violet",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -3,
+          "max": 0,
+          "quote": "Suitable for new and fine-grained snow from 0°C to -3°C, and for old/transformed snow from -1°C to -6°C."
+        },
+        "transformed": {
+          "min": -6,
+          "max": -1,
+          "quote": "Suitable for new and fine-grained snow from 0°C to -3°C, and for old/transformed snow from -1°C to -6°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp50-pro-light-violet-3c-to-0c-43g--VP50-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "VP55",
+      "code": "VP55",
+      "name": "VP55 Pro Violet",
+      "waxLine": "VP",
+      "kind": "hardWax",
+      "waxColour": "violet",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -2,
+          "max": 1,
+          "quote": "Swix VP55 Pro Violet er en mørk fiolett festevoks tilpasset fuktig, ny eller finkornet snø fra +1°C til -2°C, samt eldre/omdannet snø fra 0°C til -5°C."
+        },
+        "transformed": {
+          "min": -5,
+          "max": 0,
+          "quote": "Swix VP55 Pro Violet er en mørk fiolett festevoks tilpasset fuktig, ny eller finkornet snø fra +1°C til -2°C, samt eldre/omdannet snø fra 0°C til -5°C."
+        }
+      },
+      "quoteLang": "no",
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp55-pro-violet-2c-to-1c-43g--VP55-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "The description is only published in Norwegian (EU and US pages, checked 2026-12-14). Its ranges match the structured page data."
+    },
+    {
+      "id": "VP60",
+      "code": "VP60",
+      "name": "VP60 Pro Violet/Red",
+      "waxLine": "VP",
+      "kind": "hardWax",
+      "waxColour": "violet/red",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": -1,
+          "max": 2,
+          "quote": "Swix VP60 Pro Violet/Red is a violet-red grip wax for new and fine-grained snow from +2°C to -1°C, and old/transformed snow from +1°C to -4°C."
+        },
+        "transformed": {
+          "min": -4,
+          "max": 1,
+          "quote": "Swix VP60 Pro Violet/Red is a violet-red grip wax for new and fine-grained snow from +2°C to -1°C, and old/transformed snow from +1°C to -4°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp60-pro-violet-red-1c-to-2c-43g--VP60-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "VP65",
+      "code": "VP65",
+      "name": "VP65 Pro Black/Red",
+      "waxLine": "VP",
+      "kind": "hardWax",
+      "waxColour": "black/red",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": 0,
+          "max": 2,
+          "quote": "Swix VP65 Pro Black/Red is a red/black grip wax for new and fine-grained snow from 0°C to +2°C, and old/transformed snow from 0°C to -4°C."
+        },
+        "transformed": {
+          "min": -4,
+          "max": 0,
+          "quote": "Swix VP65 Pro Black/Red is a red/black grip wax for new and fine-grained snow from 0°C to +2°C, and old/transformed snow from 0°C to -4°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp65-pro-black-red-0c-to-2c-43g--VP65-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "VP70",
+      "code": "VP70",
+      "name": "VP70 Pro Yellow",
+      "waxLine": "VP",
+      "kind": "hardWax",
+      "waxColour": "yellow",
+      "ranges": {
+        "basis": "bySnow",
+        "new": {
+          "min": 0,
+          "max": 3,
+          "quote": "Swix VP70 Pro Yellow is a yellow grip wax for new and fine-grained snow from 0°C to +3°C, and old/transformed snow from +2°C to -1°C."
+        },
+        "transformed": {
+          "min": -1,
+          "max": 2,
+          "quote": "Swix VP70 Pro Yellow is a yellow grip wax for new and fine-grained snow from 0°C to +3°C, and old/transformed snow from +2°C to -1°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp70-pro-yellow-0c-to-3c-43g--VP70-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "VG30",
+      "code": "VG30",
+      "name": "VG30 Base Wax Blue",
+      "waxLine": "VG",
+      "kind": "binder",
+      "waxColour": "blue",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -20,
+          "max": 1,
+          "quote": "Base wax for all grip waxes for fresh snow, fine snow and old/transformed snow from +1°C to -20°C."
+        }
+      },
+      "useQuote": "Base wax for all grip waxes for fresh snow, fine snow and old/transformed snow from +1°C to -20°C.",
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vg30-base-wax-blue-43g--VG030-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "VG35",
+      "code": "VG35",
+      "name": "VG35 Base Binder Green",
+      "waxLine": "VG",
+      "kind": "binder",
+      "waxColour": "green",
+      "ranges": {
+        "basis": "none"
+      },
+      "useQuote": "For coarse-grained snow which causes high wear on the grip wax.",
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vg35-base-binder-green-43g--VG035-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "The description says \"conditions below -1°C\" but gives no lower limit, so no range is stored; structured page data says -22…-1 °C."
+    },
+    {
+      "id": "VGS35C",
+      "code": "VGS35C",
+      "name": "VGS35C Base Binder Spray",
+      "waxLine": "VGS",
+      "kind": "binder",
+      "ranges": {
+        "basis": "none"
+      },
+      "useQuote": "Swix VGS35C Base Binder Spray is a practical spray-on base binder for fine-grained and transformed snow.",
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/kick-wax/vgs35c-base-binder-spray-70-ml--VGS35C-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "The description gives no temperature range, so none is stored; structured page data says -22…-1 °C."
+    },
+    {
+      "id": "KX20",
+      "code": "KX20",
+      "name": "KX20 Green Base Klister",
+      "waxLine": "KX",
+      "kind": "baseKlister",
+      "waxColour": "green",
+      "ranges": {
+        "basis": "none"
+      },
+      "useQuote": "Use as a first layer to bind other klisters to the base.",
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kx20-green-base-klister-55g--KX20-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "The page gives no temperature range."
+    },
+    {
+      "id": "KX30",
+      "code": "KX30",
+      "name": "KX30 Blue Ice Klister",
+      "waxLine": "KX",
+      "kind": "klister",
+      "waxColour": "blue",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -12,
+          "max": 0,
+          "quote": "Temperature range 0°C to -12°C."
+        }
+      },
+      "useQuote": "Excellent on ice and hard packed coarse cold snow, but can also be an alternative to KX20 as base klister as the ice klister is rather easier to apply.",
+      "klisterSnow": {
+        "basis": "description",
+        "tags": [
+          {
+            "snowClass": "icy",
+            "quote": "For coarse-grained snow/ice and hard tracks at freezing temperatures."
+          }
+        ]
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kx30-blue-ice-klister-12c-to-0c-55g--KX30-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KX35",
+      "code": "KX35",
+      "name": "KX35 Violet Special Klister",
+      "waxLine": "KX",
+      "kind": "klister",
+      "waxColour": "violet",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -4,
+          "max": 1,
+          "quote": "Temperature range +1°C to -4°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "description",
+        "tags": [
+          {
+            "snowClass": "wet",
+            "quote": "Particularly suitable for coarse-grained snow when the air temperature goes from minus to plus."
+          },
+          {
+            "snowClass": "icy",
+            "quote": "Particularly suitable for coarse-grained snow when the air temperature goes from minus to plus."
+          }
+        ]
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kx35-violet-spec-klister-1c-4c--KX35-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KX35N",
+      "code": "KX35N",
+      "name": "KX35N Blue Extra Klister",
+      "waxLine": "KX",
+      "kind": "klister",
+      "waxColour": "blue extra",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -8,
+          "max": 0,
+          "quote": "New KX35N Blue Extra Klister with a temperature range 0°C to -8°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "temperatureOnly"
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kx35n-blue-extra-klister-8c-to-0c-55g--KX35N-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "The description names fine-grained snow (\"As a top layer klister it performs best on fine-grained snow from around the freezing point to colder temperatures.\"), which is neither wet nor icy, so it is tagged by temperature only."
+    },
+    {
+      "id": "KX40S",
+      "code": "KX40S",
+      "name": "KX40S Silver Klister",
+      "waxLine": "KX",
+      "kind": "klister",
+      "waxColour": "silver",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -4,
+          "max": 2,
+          "quote": "Temperature range +2°C to -4°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "description",
+        "tags": [
+          {
+            "snowClass": "wet",
+            "quote": "Works very well when it is warmer than 0°C and slightly wet fine-grained snow."
+          }
+        ]
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kx40s-silver-klister-4c-to-2c-55g--KX40S-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KX45N",
+      "code": "KX45N",
+      "name": "KX45N Violet Special Klister",
+      "waxLine": "KX",
+      "kind": "klister",
+      "waxColour": "violet special",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -4,
+          "max": 1,
+          "quote": "KX45N Violet Special Klister with a temperature range +1°C to -4°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "description",
+        "tags": [
+          {
+            "snowClass": "wet",
+            "quote": "Particularly suitable for coarse-grained snow when the air temperature goes from minus to plus."
+          },
+          {
+            "snowClass": "icy",
+            "quote": "Particularly suitable for coarse-grained snow when the air temperature goes from minus to plus."
+          }
+        ]
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kx45n-violet-special-klister-4c-to-1c-55g--KX45N-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KX55",
+      "code": "KX55",
+      "name": "KX55 Violet Extra Klister",
+      "waxLine": "KX",
+      "kind": "klister",
+      "waxColour": "violet extra",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -6,
+          "max": 4,
+          "quote": "The KX55 Violet Extra Klister is a versatile racing klister designed for a wide range of snow conditions from -6°C to +4°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "temperatureOnly"
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kx55-violet-extra-klister-6c-to-4c-55g--KX55-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KX65",
+      "code": "KX65",
+      "name": "KX65 Red Klister",
+      "waxLine": "KX",
+      "kind": "klister",
+      "waxColour": "red",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": 1,
+          "max": 5,
+          "quote": "Temperature range +1°C to +5°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "description",
+        "tags": [
+          {
+            "snowClass": "wet",
+            "quote": "For damp to wet, granular and coarse snow on the warm side of zero up to approx. +5°C."
+          }
+        ]
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kx65-red-klister-1c-to-5c-55g--KX65-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KX75",
+      "code": "KX75",
+      "name": "KX75 Red Extra Wet Klister",
+      "waxLine": "KX",
+      "kind": "klister",
+      "waxColour": "red",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": 2,
+          "max": 15,
+          "quote": "Temperature range +2°C to +15°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "description",
+        "tags": [
+          {
+            "snowClass": "wet",
+            "quote": "For snow with high water content and an air temperature well above zero."
+          }
+        ]
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kx75-red-extra-wet-klister-2c-to-15c-55g--KX75-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KB20C",
+      "code": "KB20C",
+      "name": "KB20C Base Klister Spray 70 ml",
+      "waxLine": "KB",
+      "kind": "baseKlister",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -15,
+          "max": 10,
+          "quote": "Temperature range -15°C to +10°C."
+        }
+      },
+      "useQuote": "Green base klister that is used as the first layer of klister.",
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kb20c-base-klister-spray-70ml--KB20C-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KB20-150C",
+      "code": "KB20-150C",
+      "name": "KB20-150C Base Klister Spray 150 ml",
+      "waxLine": "KB",
+      "kind": "baseKlister",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -15,
+          "max": 10,
+          "quote": "Temperature range -15°C to +10°C."
+        }
+      },
+      "useQuote": "Green base klister that is used as the first layer of klister.",
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kb20-150c-base-klister-spray-150ml--KB20-150C-V",
+        "checkedAt": "2026-12-14"
+      }
+    }
+  ]
 }

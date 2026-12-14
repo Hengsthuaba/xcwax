@@ -70,9 +70,13 @@ export const productSchema = z
     name: z.string().min(1),
     waxLine: z.string().min(1),
     kind: kindSchema,
-    /** The colour word in the product name, lower case (e.g. "blue extra"). */
-    waxColour: z.string().regex(/^[a-z]+( [a-z]+)*(\/[a-z]+( [a-z]+)*)?$/),
+    /** The colour word in the product name, lower case (e.g. "blue extra"); absent when the name has none. */
+    waxColour: z.string().regex(/^[a-z]+( [a-z]+)*(\/[a-z]+( [a-z]+)*)?$/).optional(),
     ranges: rangesSchema,
+    /** The Swix sentence saying what the product is for; quoted in explanations (e.g. the binder rule). */
+    useQuote: z.string().min(1).optional(),
+    /** Language of the quotes when Swix only publishes them in another language than English. */
+    quoteLang: z.enum(['no']).optional(),
     klisterSnow: klisterSnowSchema.optional(),
     source: z.object({ url: swixUrl, checkedAt: isoDate }).strict(),
     /** Disagreements between name, description and structured page data, and how they were settled. */
