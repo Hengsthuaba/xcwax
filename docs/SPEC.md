@@ -94,6 +94,11 @@ How the steps read the series (T07, `src/engine/classifier.ts`):
 - All matches from the wax box are equal options, with no ranking (Q10, Q12).
 - **If it slips** → the next warmer product of the same kind in the wax box; **if it ices** → the next colder. "Warmer" and "colder" compare range midpoints.
 
+How the matcher reads this (T08, `src/engine/match.ts`):
+
+- "Next warmer" is the owned product with the nearest midpoint above the warmest match ("next colder": below the coldest), among products that take part for the snow class; all products tied on that midpoint are shown. No line when nothing fits.
+- Hard-wax ranges above 0 °C (e.g. V60 transformed −1…+1, V55 new 0…+1) only fire under an override, because the classifier calls ≥ 0 °C wet. They stay as Swix publishes them; the "may be wet" hint covers the override case.
+
 ### 4.3 Binder rule (Q13)
 
 | Situation | Line | Products |
@@ -102,12 +107,13 @@ How the steps read the series (T07, `src/engine/classifier.ts`):
 | hard wax, Transformed snow, ≤ −1 °C | recommended | VG35, VGS35C |
 | hard wax, New snow | optional, for durability | VG30 |
 
-Each line quotes the Swix sentence it rests on.
+Each line quotes the Swix sentence it rests on (the product's `useQuote`). KB20-150C, the 150 ml KB20C, counts with KB20C. A binder line shows the owned rule products; when none is owned, all of them, marked "not in your box". KX30 is listed as an alternative only when owned.
 
 ### 4.4 Wax box edge cases (Q19)
 
 - Empty wax box → match against the whole library, with a banner to set up the box.
 - Nothing in the box fits → say so, show the nearest owned product with how far it is out of range, and the library products that would fit, marked "not in your box".
+- "Nearest" measures from the closest range edge (from ±0.5 °C around a one-point range); ties are all shown. With an empty box and nothing in the library fitting (e.g. klister at −20 °C), the nearest library product is shown.
 
 ### 4.5 Overrides (Q18)
 
