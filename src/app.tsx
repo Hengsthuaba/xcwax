@@ -5,6 +5,8 @@ import { PlacePicker } from './places/PlacePicker.tsx'
 import { createPlaceStore } from './places/store.ts'
 import { ResultScreen } from './result/ResultScreen.tsx'
 import { createSession } from './result/session.ts'
+import { createWaxBoxModel } from './waxbox/model.ts'
+import { WaxBoxScreen } from './waxbox/WaxBoxScreen.tsx'
 import { openWeatherStore } from './weather/cache.ts'
 
 const places = createPlacesModel({
@@ -12,20 +14,37 @@ const places = createPlacesModel({
   language: () => 'en',
   geolocation: 'geolocation' in navigator ? navigator.geolocation : undefined,
 })
+const waxBox = createWaxBoxModel(localStorage, library)
+const session = createSession({ place: places.current, weatherStore: openWeatherStore(), storage: localStorage, library, waxBox: waxBox.ids })
 
-/** Empty until the wax box screen (T12): the engine then matches the whole library. */
-const waxBox = signal<readonly string[]>([])
-
-const session = createSession({ place: places.current, weatherStore: openWeatherStore(), storage: localStorage, library, waxBox })
+/** Two views, addressed by hash so the browser's Back button works on any base path. */
+type View = 'result' | 'waxBox'
+const viewFromHash = (): View => (location.hash === '#/wax-box' ? 'waxBox' : 'result')
+const view = signal<View>(viewFromHash())
+addEventListener('hashchange', () => {
+  view.value = viewFromHash()
+  scrollTo(0, 0)
+})
 
 export function App() {
   const place = places.current.value
   return (
     <>
+      <header class="top">
+        <h1 class="brand">
+          <a href="#/">xcwax</a>
+        </h1>
+        <nav>{view.value === 'result' ? <a href="#/wax-box">Wax box</a> : <a href="#/">Back to recommendation</a>}</nav>
+      </header>
       <main>
-        <h1>xcwax</h1>
-        <PlacePicker model={places} />
-        {place && <ResultScreen session={session} place={place} library={library} />}
+        {view.value === 'waxBox' ? (
+          <WaxBoxScreen model={waxBox} library={library} />
+        ) : (
+          <>
+            <PlacePicker model={places} />
+            {place && <ResultScreen session={session} place={place} library={library} />}
+          </>
+        )}
       </main>
       <footer>
         <p>Not affiliated with or endorsed by Swix or Brav. Swix and all product names are trademarks of their owner.</p>
