@@ -83,6 +83,17 @@ describe('wax data schema', () => {
     expectInvalid([{ ...glide, quoteLang: 'de' }], /quoteLang/)
   })
 
+  it('accepts a range quoted from the product name, and one from the spec table with a note', () => {
+    const fromName = { ...glide, ranges: { basis: 'single', all: { min: -8, max: -2, quote: 'PS7 Violet -2°C/-8°C', quoteFrom: 'name' } } }
+    const fromSpecs = {
+      ...glide,
+      id: 'PS10L',
+      ranges: { basis: 'single', all: { min: 0, max: 10, quote: 'Temperature Low (°C): 0, Temperature High (°C): 10', quoteFrom: 'specs' } },
+      note: 'Description and name give no range.',
+    }
+    expect(() => validateWaxLibrary(lib([fromName, fromSpecs]))).not.toThrow()
+  })
+
   it('accepts a klister whose text names no snow type', () => {
     expect(() => validateWaxLibrary(lib([{ ...klister, klisterSnow: { basis: 'temperatureOnly' } }]))).not.toThrow()
   })
@@ -98,6 +109,17 @@ describe('wax data schema', () => {
       { ...klister, klisterSnow: { basis: 'description', tags: [{ snowClass: 'icy', quote: q }, { snowClass: 'icy', quote: q }] } },
       /duplicate klister snow class/,
     ],
+    [
+      'quoteFrom without a quote',
+      { ...glide, ranges: { basis: 'single', all: { min: -8, max: -2, quoteFrom: 'name' } }, unverified: true, waxLine: 'K' },
+      /quoteFrom needs a quote/,
+    ],
+    [
+      'range from the spec table without a note',
+      { ...glide, ranges: { basis: 'single', all: { min: -8, max: -2, quote: q, quoteFrom: 'specs' } } },
+      /spec table needs a note/,
+    ],
+    ['unknown quoteFrom', { ...glide, ranges: { basis: 'single', all: { min: -8, max: -2, quote: q, quoteFrom: 'packaging' } } }, /quoteFrom/],
     ['range without quote', { ...glide, ranges: { basis: 'single', all: { min: -8, max: -2 } } }, /needs its Swix quote/],
     ['source outside swixsport.com', { ...glide, source: { ...source, url: 'https://example.com/ps7' } }, /source/],
     ['source over http', { ...glide, source: { ...source, url: 'http://swixsport.com/eu/x' } }, /source/],

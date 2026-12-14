@@ -839,6 +839,401 @@
         "url": "https://swixsport.com/eu/ski-wax/klister/kb20-150c-base-klister-spray-150ml--KB20-150C-V",
         "checkedAt": "2026-12-14"
       }
+    },
+    {
+      "id": "PS-Polar",
+      "code": "PS Polar",
+      "name": "PS Polar",
+      "waxLine": "PS-solid",
+      "kind": "glide",
+      "waxColour": "polar",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -32,
+          "max": -14,
+          "quote": "PS Polar -14°C/-32°C",
+          "quoteFrom": "name"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps-polar-14c-32c-180g--PSP-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "PS5",
+      "code": "PS5",
+      "name": "PS5 Turquoise",
+      "waxLine": "PS-solid",
+      "kind": "glide",
+      "waxColour": "turquoise",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -18,
+          "max": -10,
+          "quote": "PS5 is recommended from -10°C to -18 degrees."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps5-turquoise-10c-18c-180g--PS05-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "PS6",
+      "code": "PS6",
+      "name": "PS6 Blue",
+      "waxLine": "PS-solid",
+      "kind": "glide",
+      "waxColour": "blue",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -12,
+          "max": -6,
+          "quote": "PS6 is recommended from -6°C to -12°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps6-blue-6c-12c-180g--PS06-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "PS7",
+      "code": "PS7",
+      "name": "PS7 Violet",
+      "waxLine": "PS-solid",
+      "kind": "glide",
+      "waxColour": "violet",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -8,
+          "max": -2,
+          "quote": "PS7 is recommended from -2°C to -8°C degrees."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps7-violet-2c-8c-180g--PS07-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "PS8",
+      "code": "PS8",
+      "name": "PS8 Red",
+      "waxLine": "PS-solid",
+      "kind": "glide",
+      "waxColour": "red",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -4,
+          "max": 4,
+          "quote": "PS8 is recommended from -4°C to +4 degrees."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps8-red-4c-4c-180g--PS08-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "PS10",
+      "code": "PS10",
+      "name": "PS10 Yellow",
+      "waxLine": "PS-solid",
+      "kind": "glide",
+      "waxColour": "yellow",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": 0,
+          "max": 10,
+          "quote": "PS10 is recommended from 0°C to +10 degrees."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps10-yellow-0c-10c-180g--PS10-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "PS6L",
+      "code": "PS6L",
+      "name": "PS6 Liquid Blue",
+      "waxLine": "PS-liquid",
+      "kind": "glide",
+      "waxColour": "blue",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -12,
+          "max": -6,
+          "quote": "Optimal performance in temperatures from -6°C to -12°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/ps6-liquid-blue-80ml--PS06L-80-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "PS7L",
+      "code": "PS7L",
+      "name": "PS7 Liquid Violet",
+      "waxLine": "PS-liquid",
+      "kind": "glide",
+      "waxColour": "violet",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -8,
+          "max": -2,
+          "quote": "Optimal performance in temperatures from -2°C to -8°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/ps7-liquid-violet-80ml--PS07L-80-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "PS8L",
+      "code": "PS8L",
+      "name": "PS8 Liquid Red",
+      "waxLine": "PS-liquid",
+      "kind": "glide",
+      "waxColour": "red",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -4,
+          "max": 4,
+          "quote": "Optimal performance in temperatures from -4°C to +4°C."
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/ps8-liquid-red-80ml--PS08L-80-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "The 250 ml page has no structured temperature data; the 80 ml page used here has it, and it agrees with the description."
+    },
+    {
+      "id": "PS10L",
+      "code": "PS10L",
+      "name": "PS10 Liquid Yellow",
+      "waxLine": "PS-liquid",
+      "kind": "glide",
+      "waxColour": "yellow",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": 0,
+          "max": 10,
+          "quote": "Temperature Low (°C): 0, Temperature High (°C): 10",
+          "quoteFrom": "specs"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/ps10-liquid-yellow-80ml--PS10L-80-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "Neither the name nor the description of either pack size gives a temperature range (the description says \"warm, fine-grained snow\"). The range is taken from the 80 ml page's spec table (which lists the form as \"Solid\" by mistake). The 250 ml page's spec table only has \"Temperature Low (°C): 10\", apparently the high limit in the wrong field. Same as PS10 solid (0…+10 °C)."
+    },
+    {
+      "id": "HS5",
+      "code": "HS5",
+      "name": "HS5 Turquoise",
+      "waxLine": "HS-solid",
+      "kind": "glide",
+      "waxColour": "turquoise",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -18,
+          "max": -10,
+          "quote": "HS5 Turquoise -10°C/-18°C",
+          "quoteFrom": "name"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/hs5-turquoise-10c-18c-180g--HS05-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "HS6",
+      "code": "HS6",
+      "name": "HS6 Blue",
+      "waxLine": "HS-solid",
+      "kind": "glide",
+      "waxColour": "blue",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -12,
+          "max": -6,
+          "quote": "HS6 Blue -6°C/-12°C",
+          "quoteFrom": "name"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/hs6-blue-6c-12c-180g--HS06-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "HS7",
+      "code": "HS7",
+      "name": "HS7 Violet",
+      "waxLine": "HS-solid",
+      "kind": "glide",
+      "waxColour": "violet",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -8,
+          "max": -2,
+          "quote": "HS7 Violet -2°C/-8°C",
+          "quoteFrom": "name"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/hs7-violet-2c-8c-180g--HS07-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "HS8",
+      "code": "HS8",
+      "name": "HS8 Red",
+      "waxLine": "HS-solid",
+      "kind": "glide",
+      "waxColour": "red",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -4,
+          "max": 4,
+          "quote": "HS8 Red -4°C/+4°C",
+          "quoteFrom": "name"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/hs8-red-4c-4c-180g--HS08-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "HS10",
+      "code": "HS10",
+      "name": "HS10 Yellow",
+      "waxLine": "HS-solid",
+      "kind": "glide",
+      "waxColour": "yellow",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": 0,
+          "max": 10,
+          "quote": "HS10 Yellow 0°C/+10°C",
+          "quoteFrom": "name"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/hs10-yellow-0c-10c-180g--HS10-18-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "HS6L",
+      "code": "HS6L",
+      "name": "HS6 Liquid Blue",
+      "waxLine": "HS-liquid",
+      "kind": "glide",
+      "waxColour": "blue",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -12,
+          "max": -4,
+          "quote": "HS6 Liq. Blue -4°C/-12°C",
+          "quoteFrom": "name"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/hs6-liq-blue-4c-12c-125ml--HS06L-125-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "The description only gives the cold limit (\"down to -12°C\"), which agrees with the name; the warm limit -4 °C is from the name. HS6 solid is -6…-12 °C."
+    },
+    {
+      "id": "HS7L",
+      "code": "HS7L",
+      "name": "HS7 Liquid Violet",
+      "waxLine": "HS-liquid",
+      "kind": "glide",
+      "waxColour": "violet",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -8,
+          "max": -2,
+          "quote": "HS7 Liq. Violet -2°C/-8°C",
+          "quoteFrom": "name"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/hs7-liq-violet-2c-8c-125ml--HS07L-125-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "HS8L",
+      "code": "HS8L",
+      "name": "HS8 Liquid Red",
+      "waxLine": "HS-liquid",
+      "kind": "glide",
+      "waxColour": "red",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -4,
+          "max": 4,
+          "quote": "HS8 Liq. Red -4°C/+4°C",
+          "quoteFrom": "name"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/hs8-liq-red-4c-4c-125ml--HS08L-125-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "HS10L",
+      "code": "HS10L",
+      "name": "HS10 Liquid Yellow",
+      "waxLine": "HS-liquid",
+      "kind": "glide",
+      "waxColour": "yellow",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": 2,
+          "max": 10,
+          "quote": "HS10 Liq. Yellow +2°C/+10°C",
+          "quoteFrom": "name"
+        }
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/hs10-liq-yellow-2c-10c-125ml--HS10L-125-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "HS10 solid starts at 0 °C; the liquid starts at +2 °C (name and spec table agree)."
     }
   ]
 }

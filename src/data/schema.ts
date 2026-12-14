@@ -25,9 +25,15 @@ export const rangeSchema = z
     max: z.number().min(-40).max(20),
     /** The Swix sentence the range is taken from; required unless the product is unverified. */
     quote: z.string().min(1).optional(),
+    /**
+     * Where on the page the quote comes from when the description gives no range (ADR 0002):
+     * the product name, or the structured spec table. Absent means the description text.
+     */
+    quoteFrom: z.enum(['name', 'specs']).optional(),
   })
   .strict()
   .refine((r) => r.min <= r.max, { message: 'min must be <= max' })
+  .refine((r) => !r.quoteFrom || r.quote, { message: 'quoteFrom needs a quote' })
 
 export const rangesSchema = z.discriminatedUnion('basis', [
   /** Hard waxes: separate ranges for new and transformed snow. */
@@ -103,10 +109,13 @@ export const productSchema = z
       if (new Set(classes).size !== classes.length) issue('duplicate klister snow class tag')
     }
 
-    if (!p.unverified) {
-      const ranges =
-        p.ranges.basis === 'bySnow' ? [p.ranges.new, p.ranges.transformed] : p.ranges.basis === 'single' ? [p.ranges.all] : []
-      if (ranges.some((r) => !r.quote)) issue('every range needs its Swix quote unless the product is unverified')
+    const ranges =
+      p.ranges.basis === 'bySnow' ? [p.ranges.new, p.ranges.transformed] : p.ranges.basis === 'single' ? [p.ranges.all] : []
+    if (!p.unverified && ranges.some((r) => !r.quote)) {
+      issue('every range needs its Swix quote unless the product is unverified')
+    }
+    if (ranges.some((r) => r.quoteFrom === 'specs') && !p.note) {
+      issue('a range taken from the spec table needs a note saying why (ADR 0002)')
     }
   })
 
