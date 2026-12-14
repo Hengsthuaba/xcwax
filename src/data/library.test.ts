@@ -11,6 +11,14 @@ const GRIP_CORE = {
   KB: ['KB20C', 'KB20-150C'],
 }
 
+/** Other grip products (spec §2): may ship unverified, but every unverified one says why in a note. */
+const GRIP_OTHER = {
+  K: ['K21S', 'K22'],
+  'K-spray': ['K65C', 'K70C'],
+  KN: ['KN33', 'KN44'],
+  KC: ['KC60'],
+}
+
 /** Glide products (spec §2): one entry per wax, not per pack size; must all be fully sourced. */
 const GLIDE = {
   'PS-solid': ['PS-Polar', 'PS5', 'PS6', 'PS7', 'PS8', 'PS10'],
@@ -72,5 +80,23 @@ describe('glide data', () => {
     }
     expect(range('HS6L')).toEqual([-12, -4])
     expect(range('HS6')).toEqual([-12, -6])
+  })
+})
+
+describe('other grip data', () => {
+  it.each(Object.entries(GRIP_OTHER))('wax line %s has exactly the expected products', (line, codes) => {
+    const inLine = library.products.filter((p) => p.waxLine === line).map((p) => p.id)
+    expect(inLine.sort()).toEqual([...codes].sort())
+  })
+
+  it.each(Object.values(GRIP_OTHER).flat())('%s is a klister from swixsport.com, with a note if unverified', (id) => {
+    const p = byId.get(id)
+    expect(p?.kind).toBe('klister')
+    expect(p?.source.url).toMatch(/^https:\/\/swixsport\.com\//)
+    if (p?.unverified) expect(p.note).toBeDefined()
+  })
+
+  it('only KC60 is unverified', () => {
+    expect(library.products.filter((p) => p.unverified).map((p) => p.id)).toEqual(['KC60'])
   })
 })
