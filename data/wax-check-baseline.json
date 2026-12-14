@@ -1,0 +1,665 @@
+{
+  "checkedAt": "2026-12-14",
+  "products": {
+    "V05": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/v05-polar-hardwax-25c-to-12c-43g--V0005-V",
+      "name": "V05 Polar Hardwax -25°C to -12°C, 43g",
+      "descriptionSha256": "ba675a4e6af0c5b4cfc0844fa1472d0dbf6be990436a005b00011077aff15428",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "-12",
+        "Temperature High Transformed Snow (°C)": "-15",
+        "Temperature Low (°C)": "-25",
+        "Temperature Low New Snow (°C)": "-25",
+        "Temperature Low Transformed Snow (°C)": "-30"
+      }
+    },
+    "V20": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/v20-green-hardwax-15c-to-8c-43g--V0020-V",
+      "name": "V20 Green Hardwax -15°C to -8°C, 43g",
+      "descriptionSha256": "34e4e230b681e30fe7d1294baa8a2cfab0aa50ff17f3b0c946e83197c72dd400",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "-8",
+        "Temperature High Transformed Snow (°C)": "-10",
+        "Temperature Low (°C)": "-15",
+        "Temperature Low New Snow (°C)": "-15",
+        "Temperature Low Transformed Snow (°C)": "-18"
+      }
+    },
+    "V30": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/v30-blue-hardwax-10c-to-2c-43g--V0030-V",
+      "name": "V30 Blue Hardwax -10°C to -2°C, 43g",
+      "descriptionSha256": "ce36111296242ac8f6c038930b1683147c50b5eabe8da7f7afd77d4b88007aff",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "-2",
+        "Temperature High Transformed Snow (°C)": "-5",
+        "Temperature Low (°C)": "10",
+        "Temperature Low New Snow (°C)": "-10",
+        "Temperature Low Transformed Snow (°C)": "-15"
+      }
+    },
+    "V40": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/v40-blue-extra-hardwax-7c-to-1c-43g--V0040-V",
+      "name": "V40 Blue Extra Hardwax -7°C to -1°C, 43g",
+      "descriptionSha256": "753b5ad616ec7af6d608f5c0ee12e05982a90a763e30c6fffe1fbdaf3d6c26ff",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "-1",
+        "Temperature High Transformed Snow (°C)": "-3",
+        "Temperature Low (°C)": "-7",
+        "Temperature Low New Snow (°C)": "-7",
+        "Temperature Low Transformed Snow (°C)": "-10"
+      }
+    },
+    "V45": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/v45-violet-special-hardwax-3c-to-0c-43g--V0045-V",
+      "name": "V45 Violet Special Hardwax -3°C to 0°C, 43g",
+      "descriptionSha256": "b9515fd3e270797ea5a34044b88e35d1dedd5367dd4357676ff2e6733b161c4f",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "0",
+        "Temperature High Transformed Snow (°C)": "-2",
+        "Temperature Low (°C)": "-3",
+        "Temperature Low New Snow (°C)": "-3",
+        "Temperature Low Transformed Snow (°C)": "-6"
+      }
+    },
+    "V50": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/v50-violet-hardwax-0c-43g--V0050-V",
+      "name": "V50 Violet Hardwax 0°C, 43g",
+      "descriptionSha256": "9f5e602bc947c2a70f99facb64b17578340407ba0bb1dc945708fd6c4945dfc8",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "0",
+        "Temperature High Transformed Snow (°C)": "-1",
+        "Temperature Low (°C)": "0",
+        "Temperature Low New Snow (°C)": "0",
+        "Temperature Low Transformed Snow (°C)": "-3"
+      }
+    },
+    "V55": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/v55-red-special-hardwax-0c-to-1c-43g--V0055-V",
+      "name": "V55 Red Special Hardwax 0°C to +1°C, 43g",
+      "descriptionSha256": "e1df0a6af36fcfd22833c420231b39c0f9372c70cca1f0edd9e3e40fc345d29c",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "1",
+        "Temperature High Transformed Snow (°C)": "0",
+        "Temperature Low (°C)": "0",
+        "Temperature Low New Snow (°C)": "0",
+        "Temperature Low Transformed Snow (°C)": "-2"
+      }
+    },
+    "V60": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/v60-red-silver-hardwax-0c-to-3c-43g--V0060-V",
+      "name": "V60 Red/Silver Hardwax 0°C to +3°C, 43g",
+      "descriptionSha256": "614dcac60a34c2c0e4cc062bcf49422dcd3859769766cc14a13810ffee87275b",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "3",
+        "Temperature High Transformed Snow (°C)": "1",
+        "Temperature Low (°C)": "0",
+        "Temperature Low New Snow (°C)": "0",
+        "Temperature Low Transformed Snow (°C)": "-1"
+      }
+    },
+    "VP30": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp30-pro-light-blue-16c-to-8c-43g--VP30-V",
+      "name": "VP30 Pro Light Blue -16°C to -8°C, 43g",
+      "descriptionSha256": "59314d8e4d27f2e19c7249257ac10c0943a45c25a6bb2793d29469a967f6877a",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "-8",
+        "Temperature High Transformed Snow (°C)": "-12",
+        "Temperature Low (°C)": "-16",
+        "Temperature Low New Snow (°C)": "-16",
+        "Temperature Low Transformed Snow (°C)": "-20"
+      }
+    },
+    "VP40": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp40-pro-blue-10c-to-4c-43g--VP40-V",
+      "name": "VP40 Pro Blue -10°C to -4°C, 43g",
+      "descriptionSha256": "d01dab45a4031841cff06a258c81e72d1a097f6c37d259a0f9a2e0ed25b75ff8",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "-4",
+        "Temperature High Transformed Snow (°C)": "-5",
+        "Temperature Low (°C)": "-10",
+        "Temperature Low New Snow (°C)": "-10",
+        "Temperature Low Transformed Snow (°C)": "-14"
+      }
+    },
+    "VP45": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp45-pro-blue-violet-5c-to-1c-43g--VP45-V",
+      "name": "VP45 Pro Blue/Violet -5°C to -1°C, 43g",
+      "descriptionSha256": "98d63bc886d413fb9f85ae6e01c8007ae41b955ab98304b6e4c3298e4bca12d5",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "-1",
+        "Temperature High Transformed Snow (°C)": "-3",
+        "Temperature Low New Snow (°C)": "-5",
+        "Temperature Low Transformed Snow (°C)": "-8"
+      }
+    },
+    "VP50": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp50-pro-light-violet-3c-to-0c-43g--VP50-V",
+      "name": "VP50 Pro Light Violet -3°C to 0°C, 43g",
+      "descriptionSha256": "da544cfc68bc197b6221cc835fea93945a1c0e5082abc379c60fefac7b94ada3",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "0",
+        "Temperature High Transformed Snow (°C)": "-1",
+        "Temperature Low (°C)": "-3",
+        "Temperature Low New Snow (°C)": "-3",
+        "Temperature Low Transformed Snow (°C)": "-6"
+      }
+    },
+    "VP55": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp55-pro-violet-2c-to-1c-43g--VP55-V",
+      "name": "VP55 Pro Violet -2°C to +1°C, 43g",
+      "descriptionSha256": "fb6e17cdcb04926b2ff34d62c07f3a0509a69cfde6d8335f3b61812b6073a4af",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "1",
+        "Temperature High Transformed Snow (°C)": "0",
+        "Temperature Low (°C)": "-2",
+        "Temperature Low New Snow (°C)": "-2",
+        "Temperature Low Transformed Snow (°C)": "-5"
+      }
+    },
+    "VP60": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp60-pro-violet-red-1c-to-2c-43g--VP60-V",
+      "name": "VP60 Pro Violet/Red -1°C to +2°C, 43g",
+      "descriptionSha256": "1ca1626988079d612c9040a95f4dcd4895514dcb3d7591a96342cc9050915c2e",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "2",
+        "Temperature High Transformed Snow (°C)": "1",
+        "Temperature Low (°C)": "-1",
+        "Temperature Low New Snow (°C)": "-1",
+        "Temperature Low Transformed Snow (°C)": "-4"
+      }
+    },
+    "VP65": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp65-pro-black-red-0c-to-2c-43g--VP65-V",
+      "name": "VP65 Pro Black/Red 0°C to +2°C, 43g",
+      "descriptionSha256": "3972d448a45bfc63fa8515daa5b4694fcdf735726e5e665555176ed3a92ed80a",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "2",
+        "Temperature High Transformed Snow (°C)": "0",
+        "Temperature Low (°C)": "0",
+        "Temperature Low New Snow (°C)": "0",
+        "Temperature Low Transformed Snow (°C)": "-4"
+      }
+    },
+    "VP70": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vp70-pro-yellow-0c-to-3c-43g--VP70-V",
+      "name": "VP70 Pro Yellow 0°C to +3°C, 43g",
+      "descriptionSha256": "df62c459f64a807a8fa9b1f0754bee4780b8a3842d72d071bbf573ad5531215f",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "3",
+        "Temperature High Transformed Snow (°C)": "2",
+        "Temperature Low (°C)": "0",
+        "Temperature Low New Snow (°C)": "0",
+        "Temperature Low Transformed Snow (°C)": "-1"
+      }
+    },
+    "VG30": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vg30-base-wax-blue-43g--VG030-V",
+      "name": "VG30 Base Wax Blue, 43g",
+      "descriptionSha256": "066cdd2e7b3b37daf0e370e771256dc2a7f8950c9d8094f3d099d790e755129e",
+      "temperatures": {
+        "Temperature High New Snow (°C)": "1",
+        "Temperature Low (°C)": "-20",
+        "Temperature Low New Snow (°C)": "-20"
+      }
+    },
+    "VG35": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vg35-base-binder-green-43g--VG035-V",
+      "name": "VG35 Base Binder Green, 43g",
+      "descriptionSha256": "c4aaab26829409553d651d1acc6505910d46325822c28560a04be6699b124f13",
+      "temperatures": {
+        "Temperature High Transformed Snow (°C)": "-1",
+        "Temperature Low (°C)": "-22",
+        "Temperature Low Transformed Snow (°C)": "-22"
+      }
+    },
+    "VGS35C": {
+      "url": "https://swixsport.com/eu/ski-wax/kick-wax/vgs35c-base-binder-spray-70-ml--VGS35C-V",
+      "name": "VGS35C Base binder spray 70 ml",
+      "descriptionSha256": "e6878af1f74b73e505d9813e98eb21be57607d348a227c8c971907e1a3aa89e5",
+      "temperatures": {
+        "Temperature High (°C)": "-1",
+        "Temperature Low (°C)": "-22"
+      }
+    },
+    "KX20": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kx20-green-base-klister-55g--KX20-V",
+      "name": "KX20 Green Base Klister 55g",
+      "descriptionSha256": "8b7b8937c878c57adbb14afa443c9660d03655bf38004e31186c0b6ba7e3303e",
+      "temperatures": {}
+    },
+    "KX30": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kx30-blue-ice-klister-12c-to-0c-55g--KX30-V",
+      "name": "KX30 Blue Ice Klister -12°C to 0°C, 55g",
+      "descriptionSha256": "54be5da71d68e9feedb089bed4d3608ca6286babb9bea47e7f0e089f69940740",
+      "temperatures": {
+        "Temperature High (°C)": "0",
+        "Temperature Low (°C)": "-12"
+      }
+    },
+    "KX35": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kx35-violet-spec-klister-1c-4c--KX35-V",
+      "name": "KX35 Violet Spec.Klister, +1C/-4C",
+      "descriptionSha256": "c73aceab990aee62390e12e40ad2bec9b9789141a304d5c156d6f2d78bd8c3bb",
+      "temperatures": {
+        "Temperature High (°C)": "1",
+        "Temperature Low (°C)": "-4"
+      }
+    },
+    "KX35N": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kx35n-blue-extra-klister-8c-to-0c-55g--KX35N-V",
+      "name": "KX35N Blue Extra Klister -8°C to 0°C, 55g",
+      "descriptionSha256": "89edebd3745871eed39fc0d751c92d39c149073cd9a30f84973459cf72a31c41",
+      "temperatures": {
+        "Temperature High (°C)": "0",
+        "Temperature Low (°C)": "-8"
+      }
+    },
+    "KX40S": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kx40s-silver-klister-4c-to-2c-55g--KX40S-V",
+      "name": "KX40S Silver Klister -4°C to +2°C, 55g",
+      "descriptionSha256": "c361f96634541bd0ba82c5c7dc03957099da56bc3ecab49d8b8d9bb6f9cc8120",
+      "temperatures": {
+        "Temperature High (°C)": "2",
+        "Temperature Low (°C)": "-4"
+      }
+    },
+    "KX45N": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kx45n-violet-special-klister-4c-to-1c-55g--KX45N-V",
+      "name": "KX45N Violet Special Klister -4°C to +1°C, 55g",
+      "descriptionSha256": "e215e93a75acea2a3b60dee06361a24e7cccd8eacd8c4fce6493d336ab9e1a57",
+      "temperatures": {
+        "Temperature High (°C)": "1",
+        "Temperature Low (°C)": "-4"
+      }
+    },
+    "KX55": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kx55-violet-extra-klister-6c-to-4c-55g--KX55-V",
+      "name": "KX55 Violet Extra Klister -6°C to +4°C, 55g",
+      "descriptionSha256": "2ec685642d2b21e0d734a3d1c8d691cd8ab191bf1cd92bc20755abc12956e23d",
+      "temperatures": {
+        "Temperature High (°C)": "4",
+        "Temperature Low (°C)": "-6"
+      }
+    },
+    "KX65": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kx65-red-klister-1c-to-5c-55g--KX65-V",
+      "name": "KX65 Red Klister +1°C to +5°C, 55g",
+      "descriptionSha256": "9f4d31afbc4a94ce9ce42be621adfc7ad9dd454cfd07f6ef6f886510b4df7031",
+      "temperatures": {
+        "Temperature High (°C)": "5",
+        "Temperature Low (°C)": "1"
+      }
+    },
+    "KX75": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kx75-red-extra-wet-klister-2c-to-15c-55g--KX75-V",
+      "name": "KX75 Red Extra Wet Klister +2°C to +15°C, 55g",
+      "descriptionSha256": "3e6a724479873eca51d3b8aead8a61a864371c0ab9ac2374ba15f1c2825f8515",
+      "temperatures": {
+        "Temperature High (°C)": "15",
+        "Temperature Low (°C)": "2"
+      }
+    },
+    "KB20C": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kb20c-base-klister-spray-70ml--KB20C-V",
+      "name": "KB20C Base klister spray 70ml",
+      "descriptionSha256": "1fd30e41bd7658b394c8811e3026b05bb107dfe204e0fd01c604538aebdb0b40",
+      "temperatures": {
+        "Temperature High (°C)": "10",
+        "Temperature Low (°C)": "-15"
+      }
+    },
+    "KB20-150C": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kb20-150c-base-klister-spray-150ml--KB20-150C-V",
+      "name": "KB20-150C Base klister spray 150ml",
+      "descriptionSha256": "1fd30e41bd7658b394c8811e3026b05bb107dfe204e0fd01c604538aebdb0b40",
+      "temperatures": {
+        "Temperature High (°C)": "10",
+        "Temperature Low (°C)": "-15"
+      }
+    },
+    "K21S": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/k21s-universal-silver-klister-5c-to-3c-55g--K21S-V",
+      "name": "K21S Universal Silver Klister -5°C to +3°C, 55g",
+      "descriptionSha256": "7dbd829111a009fa55d748690e9f1f1efe829b8ecf6fe5a9a778a1db66dc35cf",
+      "temperatures": {
+        "Temperature High (°C)": "3",
+        "Temperature Low (°C)": "-5"
+      }
+    },
+    "K22": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/k22-universal-vm-klister-3c-to-10c-55g--K22-V",
+      "name": "K22 Universal VM Klister -3°C to +10°C, 55g",
+      "descriptionSha256": "66260f7284dfef19f533b4ad681820b283e2630a019ed925c1b0cc96771c5b2c",
+      "temperatures": {
+        "Temperature High (°C)": "10",
+        "Temperature Low (°C)": "-3"
+      }
+    },
+    "K65C": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/k65c-uni-quick-klister-150ml--K65C-V",
+      "name": "K65C Uni quick klister 150ml",
+      "descriptionSha256": "a87dc97a7a8eb985941860bd07a0854d5b7b67bb97701423cd363274b373976d",
+      "temperatures": {
+        "Temperature High (°C)": "10",
+        "Temperature Low (°C)": "-5"
+      }
+    },
+    "K70C": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/k70c-red-quick-klister-150ml--K70C-V",
+      "name": "K70C Red quick klister 150ml",
+      "descriptionSha256": "d85a81720e5dd82c8114e470bd5e864a39bcb48192a17f078cff625789f76065",
+      "temperatures": {
+        "Temperature High (°C)": "15",
+        "Temperature Low (°C)": "0"
+      }
+    },
+    "KN33": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kn33-nero-klister-7c-to-1c-55g--KN33-V",
+      "name": "KN33 Nero Klister -7°C to +1°C, 55g",
+      "descriptionSha256": "4269c3897cf9dfa3e4011edb13f43b5b96046bf1bc3790975d0bcc53e7db50db",
+      "temperatures": {
+        "Temperature High (°C)": "1",
+        "Temperature Low (°C)": "-7"
+      }
+    },
+    "KN44": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kn44-nero-klister-3c-to-5c-55g--KN44-V",
+      "name": "KN44 Nero Klister -3°C to +5°C, 55g",
+      "descriptionSha256": "d47f658043a36be2e51d85c43534376b3eff217d636e0c6df3d8160fa2d7aaba",
+      "temperatures": {
+        "Temperature High (°C)": "5",
+        "Temperature Low (°C)": "-3"
+      }
+    },
+    "KC60": {
+      "url": "https://swixsport.com/eu/ski-wax/klister/kc60-world-cup-red-klister-55g--KC60-26-55-V",
+      "name": "KC60 World Cup Red Klister 55g",
+      "descriptionSha256": "ca1ffc81a3459bc04717f8504e55ce543c8f2c136da96b8900470b58ceca20da",
+      "temperatures": {
+        "Temperature Low (°C)": "0"
+      }
+    },
+    "PS-Polar": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps-polar-14c-32c-180g--PSP-18-V",
+      "name": "PS Polar -14°C/-32°C, 180g",
+      "descriptionSha256": "b537947b101e8c91cfa4dafd9358438fb1e93b15e0407349c929f629d0cb61c9",
+      "temperatures": {
+        "Temperature High (°C)": "-14",
+        "Temperature Low (°C)": "-32"
+      }
+    },
+    "PS5": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps5-turquoise-10c-18c-180g--PS05-18-V",
+      "name": "PS5 Turquoise -10°C/-18°C, 180g",
+      "descriptionSha256": "f2acc85f8c7cfd8ab6dfef2c16e0d6f5040067534cc26628b91f80c8ffa88966",
+      "temperatures": {
+        "Temperature High (°C)": "-10",
+        "Temperature Low (°C)": "-18"
+      }
+    },
+    "PS6": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps6-blue-6c-12c-180g--PS06-18-V",
+      "name": "PS6 Blue -6°C/-12°C, 180g",
+      "descriptionSha256": "0905620b113c23df6e01fe08b4a06cd64f079ff8eaff635a3080d85baa944646",
+      "temperatures": {
+        "Temperature High (°C)": "-6",
+        "Temperature Low (°C)": "-12"
+      }
+    },
+    "PS7": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps7-violet-2c-8c-180g--PS07-18-V",
+      "name": "PS7 Violet -2°C/-8°C, 180g",
+      "descriptionSha256": "6fbc90fd6abc98ba0d1bcf2fac7a2c88657ff35b086549a36da4ca596d9742ef",
+      "temperatures": {
+        "Temperature High (°C)": "-2",
+        "Temperature Low (°C)": "-8"
+      }
+    },
+    "PS8": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps8-red-4c-4c-180g--PS08-18-V",
+      "name": "PS8 Red -4°C/+4°C, 180g",
+      "descriptionSha256": "9f4430db4e3a458971a3b0630bae282bb1615e3a4d9ad93e2b2ce7f8c097217f",
+      "temperatures": {
+        "Temperature High (°C)": "4",
+        "Temperature Low (°C)": "-4"
+      }
+    },
+    "PS10": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/ps10-yellow-0c-10c-180g--PS10-18-V",
+      "name": "PS10 Yellow 0°C/+10°C, 180g",
+      "descriptionSha256": "311287f1a89dc7e9dac31e1a8a3ad6ff7b4743e176630116e9ac7c79acb165d7",
+      "temperatures": {
+        "Temperature High (°C)": "10",
+        "Temperature Low (°C)": "0"
+      }
+    },
+    "PS6L": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/ps6-liquid-blue-80ml--PS06L-80-V",
+      "name": "PS6 Liquid Blue 80ml",
+      "descriptionSha256": "35d69f5dd11535d074101ea67a858c212635b65317805ab7b6e5164b0bc1d150",
+      "temperatures": {
+        "Temperature High (°C)": "-6",
+        "Temperature Low (°C)": "-12"
+      }
+    },
+    "PS7L": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/ps7-liquid-violet-80ml--PS07L-80-V",
+      "name": "PS7 Liquid Violet 80ml",
+      "descriptionSha256": "e4db74e5578c8b7a78bff3929b68d92659a64622f5c2efd96dee1f05ee618248",
+      "temperatures": {
+        "Temperature High (°C)": "-2",
+        "Temperature Low (°C)": "-8"
+      }
+    },
+    "PS8L": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/ps8-liquid-red-80ml--PS08L-80-V",
+      "name": "PS8 Liquid Red 80ml",
+      "descriptionSha256": "999881ed1a06875047655e988eba80beeeaf1598db8da1435f6b787284ae1fd5",
+      "temperatures": {
+        "Temperature High (°C)": "4",
+        "Temperature Low (°C)": "-4"
+      }
+    },
+    "PS10L": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/ps10-liquid-yellow-80ml--PS10L-80-V",
+      "name": "PS10 Liquid Yellow 80ml",
+      "descriptionSha256": "4e49a739f0e071962b461e50abe52da810a188d5446cf3779deab02f4fb440ac",
+      "temperatures": {
+        "Temperature High (°C)": "10",
+        "Temperature Low (°C)": "0"
+      }
+    },
+    "HS5": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/hs5-turquoise-10c-18c-180g--HS05-18-V",
+      "name": "HS5 Turquoise -10°C/-18°C, 180g",
+      "descriptionSha256": "df4731b5ad94ff6ceed4ef78a52cbcfc273fc0a7deef9100876e73e47929c9e4",
+      "temperatures": {
+        "Temperature High (°C)": "-10",
+        "Temperature Low (°C)": "-18"
+      }
+    },
+    "HS6": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/hs6-blue-6c-12c-180g--HS06-18-V",
+      "name": "HS6 Blue -6°C/-12°C, 180g",
+      "descriptionSha256": "19078e7bfc927b259c692bfe9efa7d82e8e87d0c412ad899dadb56c8237d3326",
+      "temperatures": {
+        "Temperature High (°C)": "-6",
+        "Temperature Low (°C)": "-12"
+      }
+    },
+    "HS7": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/hs7-violet-2c-8c-180g--HS07-18-V",
+      "name": "HS7 Violet -2°C/-8°C, 180g",
+      "descriptionSha256": "4702bc17ebe8295e030cf64aedccb3faf34c0059281aa5fe64dbb055f8c9ac60",
+      "temperatures": {
+        "Temperature High (°C)": "-2",
+        "Temperature Low (°C)": "-8"
+      }
+    },
+    "HS8": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/hs8-red-4c-4c-180g--HS08-18-V",
+      "name": "HS8 Red -4°C/+4°C, 180g",
+      "descriptionSha256": "25fb6106fb35f373a1a200660ce7a3628df23ba027138d7877680936a0d50445",
+      "temperatures": {
+        "Temperature High (°C)": "4",
+        "Temperature Low (°C)": "-4"
+      }
+    },
+    "HS10": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/solid/hs10-yellow-0c-10c-180g--HS10-18-V",
+      "name": "HS10 Yellow 0°C/+10°C, 180g",
+      "descriptionSha256": "a8ddf3a02d749604147d2224a90f7a34ff17f72286465b7b73a56f5ba706c459",
+      "temperatures": {
+        "Temperature High (°C)": "10",
+        "Temperature Low (°C)": "0"
+      }
+    },
+    "HS6L": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/hs6-liq-blue-4c-12c-125ml--HS06L-125-V",
+      "name": "HS6 Liq. Blue -4°C/-12°C, 125ml",
+      "descriptionSha256": "6c763217fc8ad83c78197b5f9beeabc1fe5dacf420d787f2a0ffc3928c6d0e58",
+      "temperatures": {
+        "Temperature High (°C)": "-4",
+        "Temperature Low (°C)": "-12"
+      }
+    },
+    "HS7L": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/hs7-liq-violet-2c-8c-125ml--HS07L-125-V",
+      "name": "HS7 Liq. Violet -2°C/-8°C, 125ml",
+      "descriptionSha256": "2599b7c5cec7cc218aca03375b41fc04ee6d969ba57df6bb3cda9085b9e04552",
+      "temperatures": {
+        "Temperature High (°C)": "-2",
+        "Temperature Low (°C)": "-8"
+      }
+    },
+    "HS8L": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/hs8-liq-red-4c-4c-125ml--HS08L-125-V",
+      "name": "HS8 Liq. Red -4°C/+4°C, 125ml",
+      "descriptionSha256": "c442c6fb87970f5bf70b2bc7b6292b0bd0fd829fac001ff865b8e983fc6584ea",
+      "temperatures": {
+        "Temperature High (°C)": "4",
+        "Temperature Low (°C)": "-4"
+      }
+    },
+    "HS10L": {
+      "url": "https://swixsport.com/eu/ski-wax/glide-wax/liquid/hs10-liq-yellow-2c-10c-125ml--HS10L-125-V",
+      "name": "HS10 Liq. Yellow +2°C/+10°C, 125ml",
+      "descriptionSha256": "55511e8d930b5096abe6aa3697fa5babd0688000b8cc8bedd740f189cc32fa13",
+      "temperatures": {
+        "Temperature High (°C)": "10",
+        "Temperature Low (°C)": "2"
+      }
+    }
+  },
+  "codes": [
+    "100N-24",
+    "BIOB6",
+    "BIOG4",
+    "BIOR8",
+    "BP077",
+    "BP088",
+    "BP099",
+    "BPL",
+    "DH06-26",
+    "DH07-26",
+    "DH07B-26",
+    "DHB-24",
+    "DHFF",
+    "DHP-25",
+    "DHPB",
+    "DHPB-25",
+    "F4-23",
+    "HS05",
+    "HS06",
+    "HS06L",
+    "HS07",
+    "HS07L",
+    "HS08",
+    "HS08L",
+    "HS10",
+    "HS10L",
+    "K21S",
+    "K22",
+    "K65C",
+    "K70C",
+    "KB20-150C",
+    "KB20C",
+    "KC60-26",
+    "KN33",
+    "KN44",
+    "KX20",
+    "KX30",
+    "KX35",
+    "KX35N",
+    "KX40S",
+    "KX45N",
+    "KX55",
+    "KX65",
+    "KX75",
+    "LC100-26",
+    "LC100-26-50US",
+    "LFC100-25",
+    "N19",
+    "N3NC",
+    "N4C",
+    "N6C",
+    "NO-18C",
+    "NO-18U",
+    "NO-18W",
+    "NO-6C",
+    "NO-6U",
+    "NO-6W",
+    "NO-900C",
+    "NO-900U",
+    "NO-900W",
+    "PC100-25",
+    "PC35-25",
+    "PS05",
+    "PS06",
+    "PS06L",
+    "PS07",
+    "PS07L",
+    "PS08",
+    "PS08L",
+    "PS10",
+    "PS10L",
+    "PSP",
+    "SU",
+    "TSP05",
+    "TSP06",
+    "TSP07",
+    "TSP08",
+    "TSP10",
+    "TST05",
+    "TST06",
+    "TST07",
+    "TST08",
+    "TST10",
+    "U180",
+    "U2250",
+    "U2250C",
+    "U5000",
+    "U60",
+    "U900",
+    "U900C",
+    "V0005",
+    "V0020",
+    "V0030",
+    "V0040",
+    "V0045",
+    "V0050",
+    "V0055",
+    "V0060",
+    "VG030",
+    "VG035",
+    "VGS35C",
+    "VP30",
+    "VP40",
+    "VP45",
+    "VP50",
+    "VP55",
+    "VP60",
+    "VP65",
+    "VP70"
+  ]
+}

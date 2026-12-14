@@ -13,6 +13,17 @@ Every product entry was collected by hand from its public product page on swixsp
 
 The description text is treated as the source of truth (see `docs/adr/0002-description-text-wins-over-structured-data.md`). An entry marked `unverified: true` contains a value that couldn't be traced to its product page; the app says so wherever it's shown.
 
+## Keeping it current
+
+`npm run wax:check` fetches every product page named in the data file, plus the swixsport.com sitemap. It reports:
+
+- quotes that are no longer on their page
+- pages that are gone
+- names, descriptions or spec tables that changed since the last check
+- new wax codes in the sitemap
+
+It never edits the data file. A GitHub Action runs it on the 1st of each month from September to March and opens an issue when something changed. The last check is stored in `data/wax-check-baseline.json`, as page names, spec-table temperatures and a hash of each description; the description text itself is not copied. After settling the changes by hand, save a new baseline with `npm run wax:check -- --update-baseline`.
+
 ## Rights
 
 - Swix and all product names are trademarks of their owner (Brav). This project is not affiliated with or endorsed by Swix or Brav.
@@ -23,4 +34,4 @@ If you are the rights holder and want something changed or removed, please open 
 
 ## Updating the data
 
-See the README section on updating wax data (added with the wax check script). Change a value only from the current product page, update `source.checkedAt`, and keep the quote in sync with the value.
+Change a value only from the current product page, update `source.checkedAt`, and keep the quote in sync with the value. Then run `npm run wax:check -- --update-baseline` (see "Keeping it current" above); the tests fail until every product's source page is in the baseline.
