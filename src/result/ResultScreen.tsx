@@ -20,6 +20,7 @@ const TEXT = {
   loading: 'Loading weather…',
   needsConnection: 'This place needs a connection once to load its weather.',
   error: 'Weather couldn’t be loaded. Try again with “Refresh weather”.',
+  setUpBox: 'Set up your wax box',
   stale: (clock: string, ageH: number) => `Offline: weather from ${clock}, ${ageH} h old.`,
   shifted: (m: number, delta: number) =>
     `Temperatures moved to ${m} m (${delta > 0 ? '+' : ''}${delta} m, 6.5 °C per 1000 m) until the next weather update.`,
@@ -177,6 +178,11 @@ export function ResultScreen({ session, place, library }: { session: Session; pl
               </button>
             )}
             <Lines lines={rendered.conditions.filter((_, i) => i >= 2)} />
+            {rec.waxBoxEmpty && (
+              <p>
+                <a href="#/wax-box">{TEXT.setUpBox}</a>
+              </p>
+            )}
           </div>
 
           <details class="adjust">
