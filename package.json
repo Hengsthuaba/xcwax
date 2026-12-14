@@ -12,7 +12,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "check": "npm run typecheck && npm test && npm run build",
-    "weather:record": "node scripts/record-weather-fixture.ts"
+    "weather:record": "node scripts/record-weather-fixture.ts",
+    "wax:check": "node scripts/wax-check.ts"
   },
   "engines": {
     "node": ">=22.12.0"
