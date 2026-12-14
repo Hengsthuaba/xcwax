@@ -1,5 +1,8 @@
 :root {
   color-scheme: light dark;
+  /* Explicit system colours, so contrast checkers see the real background in light and dark mode. */
+  background-color: Canvas;
+  color: CanvasText;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   line-height: 1.5;
 }

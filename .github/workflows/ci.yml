@@ -35,9 +35,34 @@ jobs:
         with:
           path: dist
 
+  # Smoke test and Lighthouse on the production build (T17), with the runner's Google Chrome.
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run test:e2e
+        env:
+          CI: 'true'
+      - run: npm run lighthouse
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: browser-reports
+          path: |
+            playwright-report/
+            test-results/
+            lighthouse-report/
+          if-no-files-found: ignore
+
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: check
+    needs: [check, browser]
     runs-on: ubuntu-latest
     permissions:
       pages: write
