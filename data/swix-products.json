@@ -66,6 +66,13 @@
       "core": false
     },
     {
+      "id": "KC",
+      "name": "KC World Cup klister",
+      "mode": "grip",
+      "form": "tube",
+      "core": false
+    },
+    {
       "id": "PS-solid",
       "name": "PS solid",
       "mode": "glide",
@@ -839,6 +846,187 @@
         "url": "https://swixsport.com/eu/ski-wax/klister/kb20-150c-base-klister-spray-150ml--KB20-150C-V",
         "checkedAt": "2026-12-14"
       }
+    },
+    {
+      "id": "K21S",
+      "code": "K21S",
+      "name": "K21S Universal Silver Klister",
+      "waxLine": "K",
+      "kind": "klister",
+      "waxColour": "silver",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -5,
+          "max": 3,
+          "quote": "Universal silver klister, +3°C to -5°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "description",
+        "tags": [
+          {
+            "snowClass": "wet",
+            "quote": "Good on mixed snow (fine/coarse) from wet, newer and less grainy snow to more grainy, wet snow."
+          }
+        ]
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/k21s-universal-silver-klister-5c-to-3c-55g--K21S-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "K22",
+      "code": "K22",
+      "name": "K22 Universal VM Klister",
+      "waxLine": "K",
+      "kind": "klister",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -3,
+          "max": 10,
+          "quote": "VM Universal klister, +10°C to -3°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "description",
+        "tags": [
+          {
+            "snowClass": "wet",
+            "quote": "For coarse-grained, old snow, varying from ice/crust to wet snow."
+          },
+          {
+            "snowClass": "icy",
+            "quote": "For coarse-grained, old snow, varying from ice/crust to wet snow."
+          }
+        ]
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/k22-universal-vm-klister-3c-to-10c-55g--K22-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "K65C",
+      "code": "K65C",
+      "name": "K65C Uni Quick Klister",
+      "waxLine": "K-spray",
+      "kind": "klister",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -5,
+          "max": 10,
+          "quote": "Temperature range -5°C to +10°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "temperatureOnly"
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/k65c-uni-quick-klister-150ml--K65C-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "K70C",
+      "code": "K70C",
+      "name": "K70C Red Quick Klister",
+      "waxLine": "K-spray",
+      "kind": "klister",
+      "waxColour": "red",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": 0,
+          "max": 15,
+          "quote": "Quick klister with applicator for soaked, coarse-grained snow, 0°C to +15°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "description",
+        "tags": [
+          {
+            "snowClass": "wet",
+            "quote": "Quick klister with applicator for soaked, coarse-grained snow, 0°C to +15°C."
+          }
+        ]
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/k70c-red-quick-klister-150ml--K70C-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KN33",
+      "code": "KN33",
+      "name": "KN33 Nero Klister",
+      "waxLine": "KN",
+      "kind": "klister",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -7,
+          "max": 1,
+          "quote": "Temperature range +1°C to -7°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "temperatureOnly"
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kn33-nero-klister-7c-to-1c-55g--KN33-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KN44",
+      "code": "KN44",
+      "name": "KN44 Nero Klister",
+      "waxLine": "KN",
+      "kind": "klister",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": -3,
+          "max": 5,
+          "quote": "Temperature range -3°C to +5°C."
+        }
+      },
+      "klisterSnow": {
+        "basis": "temperatureOnly"
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kn44-nero-klister-3c-to-5c-55g--KN44-V",
+        "checkedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "KC60",
+      "code": "KC60",
+      "name": "KC60 World Cup Red Klister",
+      "waxLine": "KC",
+      "kind": "klister",
+      "waxColour": "red",
+      "ranges": {
+        "basis": "single",
+        "all": {
+          "min": 0,
+          "max": 5
+        }
+      },
+      "useQuote": "World Cup Klister for red klister conditions",
+      "klisterSnow": {
+        "basis": "temperatureOnly"
+      },
+      "source": {
+        "url": "https://swixsport.com/eu/ski-wax/klister/kc60-world-cup-red-klister-55g--KC60-26-55-V",
+        "checkedAt": "2026-12-14"
+      },
+      "note": "The page gives no range in the name or description, only \"Temperature Low (°C): 0\" in the spec table, and no high limit. The low limit 0 °C is from the spec table; the high limit +5 °C is borrowed from KX65 Red Klister (+1…+5 °C), not from this page. Form: the page gives no klister type, only \"Weight: 55 g\", the same as the KX tubes.",
+      "unverified": true
     },
     {
       "id": "PS-Polar",
