@@ -17,7 +17,7 @@ export interface WeatherStore {
   delete(placeId: string): Promise<void>
 }
 
-const DB_NAME = 'xcwax-weather'
+export const DB_NAME = 'xcwax-weather'
 const STORE = 'forecasts'
 
 const done = <T>(request: IDBRequest<T>) =>
@@ -33,7 +33,15 @@ export function openWeatherStore(factory: IDBFactory = indexedDB): WeatherStore 
     db ??= new Promise<IDBDatabase>((resolve, reject) => {
       const request = factory.open(DB_NAME, 1)
       request.onupgradeneeded = () => request.result.createObjectStore(STORE, { keyPath: 'placeId' })
-      request.onsuccess = () => resolve(request.result)
+      request.onsuccess = () => {
+        const opened = request.result
+        // Let a delete (privacy page) or a future upgrade in another tab go ahead; the next call reopens.
+        opened.onversionchange = () => {
+          opened.close()
+          db = undefined
+        }
+        resolve(opened)
+      }
       request.onerror = () => reject(request.error)
     })
     return db

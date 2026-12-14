@@ -1,6 +1,7 @@
 import { signal } from '@preact/signals'
 import { library } from './data/library.ts'
 import { lang, persistLang, t } from './i18n/lang.ts'
+import { AboutPage, PrivacyPage, REPO_URL } from './legal/LegalPages.tsx'
 import { createPlacesModel } from './places/model.ts'
 import { InstallButton, PwaNotices } from './pwa/PwaBar.tsx'
 import { PlacePicker } from './places/PlacePicker.tsx'
@@ -21,9 +22,10 @@ const places = createPlacesModel({
 const waxBox = createWaxBoxModel(localStorage, library)
 const session = createSession({ place: places.current, weatherStore: openWeatherStore(), storage: localStorage, library, waxBox: waxBox.ids })
 
-/** Two views, addressed by hash so the browser's Back button works on any base path. */
-type View = 'result' | 'waxBox'
-const viewFromHash = (): View => (location.hash === '#/wax-box' ? 'waxBox' : 'result')
+/** Views addressed by hash, so the browser's Back button works on any base path. */
+const ROUTES = { '#/wax-box': 'waxBox', '#/about': 'about', '#/privacy': 'privacy' } as const
+type View = 'result' | (typeof ROUTES)[keyof typeof ROUTES]
+const viewFromHash = (): View => ROUTES[location.hash as keyof typeof ROUTES] ?? 'result'
 const view = signal<View>(viewFromHash())
 addEventListener('hashchange', () => {
   view.value = viewFromHash()
@@ -51,6 +53,10 @@ export function App() {
       <main>
         {view.value === 'waxBox' ? (
           <WaxBoxScreen model={waxBox} library={library} />
+        ) : view.value === 'about' ? (
+          <AboutPage />
+        ) : view.value === 'privacy' ? (
+          <PrivacyPage />
         ) : (
           <>
             <PlacePicker model={places} />
@@ -60,6 +66,12 @@ export function App() {
       </main>
       <footer>
         <p>{T.footer}</p>
+        <p class="footer-links">
+          <a href="#/about">{T.nav.about}</a> · <a href="#/privacy">{T.nav.privacy}</a> ·{' '}
+          <a href={REPO_URL} rel="noopener noreferrer" target="_blank">
+            {T.nav.source}
+          </a>
+        </p>
       </footer>
     </>
   )

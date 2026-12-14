@@ -8,7 +8,7 @@ import type { SnowClass } from '../data/schema.ts'
 const en = {
   langName: 'English',
   switchTo: 'Sprache: Deutsch',
-  nav: { waxBox: 'Wax box', back: 'Back to recommendation' },
+  nav: { waxBox: 'Wax box', back: 'Back to recommendation', about: 'About', privacy: 'Privacy', source: 'Source code' },
   footer: 'Not affiliated with or endorsed by Swix or Brav. Swix and all product names are trademarks of their owner.',
 
   place: {
@@ -69,6 +69,13 @@ const en = {
     disclaimer: 'Estimates from weather models and public product data. No guarantee. Test on snow.',
   },
 
+  legal: {
+    deleteAll: 'Delete everything xcwax stored on this device',
+    confirmDelete: 'Delete saved places, wax box, settings and saved weather?',
+    confirmYes: 'Delete',
+    cancel: 'Cancel',
+  },
+
   pwa: {
     offline: 'You’re offline. The app uses the weather saved on this device.',
     install: 'Install app',
@@ -102,7 +109,7 @@ export type Dictionary = typeof en
 const de: Dictionary = {
   langName: 'Deutsch',
   switchTo: 'Language: English',
-  nav: { waxBox: 'Wachsbox', back: 'Zurück zur Empfehlung' },
+  nav: { waxBox: 'Wachsbox', back: 'Zurück zur Empfehlung', about: 'Über xcwax', privacy: 'Datenschutz', source: 'Quellcode' },
   footer: 'Nicht mit Swix oder Brav verbunden und nicht von ihnen unterstützt. Swix und alle Produktnamen sind Marken ihres Inhabers.',
 
   place: {
@@ -162,6 +169,13 @@ const de: Dictionary = {
     why: 'Warum dieses Wachs?',
     attribution: ['Wetterdaten von ', 'Open-Meteo.com', ' (', 'CC BY 4.0', '), auf die Loipenhöhe umgerechnet.'],
     disclaimer: 'Schätzungen aus Wettermodellen und öffentlichen Produktdaten. Keine Gewähr. Auf Schnee testen.',
+  },
+
+  legal: {
+    deleteAll: 'Alles löschen, was xcwax auf diesem Gerät gespeichert hat',
+    confirmDelete: 'Gespeicherte Orte, Wachsbox, Einstellungen und gespeichertes Wetter löschen?',
+    confirmYes: 'Löschen',
+    cancel: 'Abbrechen',
   },
 
   pwa: {

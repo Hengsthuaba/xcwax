@@ -71,8 +71,14 @@ export function createSession({ place, weatherStore, storage, library, waxBox, c
   const placeId = computed(() => place.value?.id ?? null)
   const weatherKey = computed(() => (place.value ? `${place.value.id}@${place.value.trailElevation}` : null))
 
+  let firstTechnique = true
   const disposers = [
-    effect(() => storage.setItem(TECHNIQUE_KEY, technique.value)),
+    // Saved only once the user picks a technique, so a fresh or wiped device keeps nothing it didn't choose.
+    effect(() => {
+      const value = technique.value
+      if (firstTechnique) firstTechnique = false
+      else storage.setItem(TECHNIQUE_KEY, value)
+    }),
     // A new place: forget the old weather and overrides, default ski time.
     effect(() => {
       void placeId.value
