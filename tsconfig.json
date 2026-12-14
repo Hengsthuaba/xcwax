@@ -20,5 +20,5 @@
     "noEmit": true,
     "types": ["vite/client", "vite-plugin-pwa/client", "node"]
   },
-  "include": ["src", "scripts", "vite.config.ts", "base-path.ts", "base-path.test.ts"]
+  "include": ["src", "scripts", "e2e", "playwright.config.ts", "vite.config.ts", "base-path.ts", "base-path.test.ts"]
 }
