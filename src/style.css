@@ -64,3 +64,142 @@ footer {
   text-decoration: underline;
   padding: 0.4rem;
 }
+
+.result .controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: end;
+  margin: 1rem 0;
+}
+
+.result fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.result fieldset legend {
+  padding: 0;
+}
+
+.result fieldset label {
+  margin-right: 0.75rem;
+}
+
+.result select,
+.result input,
+.result button {
+  font: inherit;
+}
+
+.result button {
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+.result button.link {
+  background: none;
+  border: none;
+  padding: 0 0.25rem;
+  text-decoration: underline;
+}
+
+.banner {
+  padding: 0.5rem 0.75rem;
+  border-left: 4px solid #b5790a;
+  background: color-mix(in srgb, #b5790a 12%, transparent);
+}
+
+.headline {
+  font-size: 1.25rem;
+  margin: 0.5rem 0;
+}
+
+.headline .temp {
+  font-variant-numeric: tabular-nums;
+}
+
+.badge {
+  display: inline-block;
+  white-space: nowrap;
+  margin-left: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+  font-size: 0.85rem;
+}
+
+.flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+.flag {
+  padding: 0.1rem 0.6rem;
+  border-radius: 1rem;
+  border: 1px solid #b5790a;
+  font-size: 0.85rem;
+}
+
+.adjust label {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+.adjust input[type='number'] {
+  width: 6rem;
+}
+
+.cards {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 0.5rem;
+}
+
+.wax-card {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.5rem;
+  background: var(--wax-bg);
+  color: var(--wax-fg);
+}
+
+@media (prefers-color-scheme: dark) {
+  .wax-card {
+    background: var(--wax-bg-dark);
+    color: var(--wax-fg-dark);
+  }
+}
+
+.wax-icon {
+  flex: none;
+}
+
+.why ul {
+  padding-left: 1.25rem;
+}
+
+.why li {
+  margin: 0.5rem 0;
+}
+
+.why blockquote {
+  margin: 0.25rem 0 0 0;
+  padding-left: 0.75rem;
+  border-left: 3px solid currentColor;
+  font-style: italic;
+  opacity: 0.85;
+}
+
+.attribution,
+.disclaimer {
+  margin-top: 1.5rem;
+}
